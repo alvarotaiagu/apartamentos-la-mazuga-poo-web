@@ -1,0 +1,1140 @@
+{
+ "generado": "2026-12-09",
+ "nota": "Fotos suyas: las de su motor MrPlan (1600×1200 ampliadas por su servidor: blandas) y la mayor de su WordPress. Ninguna de EuroWeb. Color y niveles corregidos sin pintar nada; nunca se sirve un ancho que esté ampliado (nitidez medida). El número de cada apartamento sale del orden de su motor (hab2 = nº 1 … hab7 = nº 6): por confirmar.",
+ "galeria": [
+  {
+   "apto": 0,
+   "estancia": "jardin",
+   "nombre": "fuera-fachada-sur",
+   "origen": "wp:P1080702",
+   "alt": "La fachada al jardín: revoco rojo, sillería gris en las esquinas, dos miradores de madera y, delante, azaleas blancas en flor",
+   "ancho": 4000,
+   "alto": 3000,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.42,
+   "fuente": "ref/origen/wordpress/P1080702.jpg"
+  },
+  {
+   "apto": 0,
+   "estancia": "jardin",
+   "nombre": "fuera-jardin",
+   "origen": "hab1-10",
+   "alt": "Uno de los bloques desde el jardín: el césped en pendiente, las terrazas de la planta baja con sus sombrillas y los miradores de la primera",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.59,
+   "fuente": "ref/origen/mrplan/hab1-10.jpg"
+  },
+  {
+   "apto": 0,
+   "estancia": "jardin",
+   "nombre": "fuera-flores",
+   "origen": "hab1-15",
+   "alt": "El jardín en primavera, con margaritas amarillas delante de la fachada y una sombrilla en la terraza",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.61,
+   "fuente": "ref/origen/mrplan/hab1-15.jpg"
+  },
+  {
+   "apto": 0,
+   "estancia": "terrazas",
+   "nombre": "fuera-terraza-1",
+   "origen": "hab1-11",
+   "alt": "Una terraza de la planta baja: suelo de baldosa, mesa y sillas de hierro y la puerta acristalada del apartamento",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.56,
+   "fuente": "ref/origen/mrplan/hab1-11.jpg"
+  },
+  {
+   "apto": 0,
+   "estancia": "terrazas",
+   "nombre": "fuera-terraza-2",
+   "origen": "hab1-13",
+   "alt": "La terraza bajo una sombrilla de madera, junto al zócalo de piedra gris",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.57,
+   "fuente": "ref/origen/mrplan/hab1-13.jpg"
+  },
+  {
+   "apto": 0,
+   "estancia": "piscina",
+   "nombre": "fuera-piscina-1",
+   "origen": "hab1-16",
+   "alt": "La piscina de forma libre con su borde de losa gris, tumbonas azules y sombrillas blancas",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.59,
+   "fuente": "ref/origen/mrplan/hab1-16.jpg"
+  },
+  {
+   "apto": 0,
+   "estancia": "piscina",
+   "nombre": "fuera-piscina-2",
+   "origen": "hab1-17",
+   "alt": "La escalera de la piscina, el agua y, detrás, el seto y las sombrillas del solárium",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.6,
+   "fuente": "ref/origen/mrplan/hab1-17.jpg"
+  },
+  {
+   "apto": 0,
+   "estancia": "piscina",
+   "nombre": "fuera-piscina-3",
+   "origen": "hab1-18",
+   "alt": "La piscina vista desde arriba, entre los árboles del jardín",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.59,
+   "fuente": "ref/origen/mrplan/hab1-18.jpg"
+  },
+  {
+   "apto": 0,
+   "estancia": "piscina",
+   "nombre": "fuera-solarium",
+   "origen": "hab1-19",
+   "alt": "El paseo de losa que lleva al solárium, con una barandilla de cristal y las sombrillas al fondo",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.56,
+   "fuente": "ref/origen/mrplan/hab1-19.jpg"
+  },
+  {
+   "apto": 0,
+   "estancia": "recepcion",
+   "nombre": "fuera-recepcion-noche",
+   "origen": "portada-recepcion",
+   "alt": "La recepción acristalada encendida de noche, con lluvia sobre el patio y, detrás, uno de los bloques",
+   "ancho": 2000,
+   "alto": 2000,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 800
+    },
+    {
+     "w": 1600,
+     "h": 1600
+    }
+   ],
+   "nitidez": 0.66,
+   "fuente": "ref/origen/mrplan/portada-recepcion.jpg"
+  },
+  {
+   "apto": 1,
+   "estancia": "salon",
+   "nombre": "a1-salon",
+   "origen": "hab2-03",
+   "alt": "El salón: sofá de flores rojas, mesa baja de cristal y paredes de fibra natural con cuadros",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.84,
+   "fuente": "ref/origen/mrplan/hab2-03.jpg"
+  },
+  {
+   "apto": 1,
+   "estancia": "salon",
+   "nombre": "a1-comedor",
+   "origen": "hab2-07",
+   "alt": "El comedor junto al salón: mesa de cristal, sillas de madera de respaldo alto y la puerta de entrada",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.97,
+   "fuente": "ref/origen/mrplan/hab2-07.jpg"
+  },
+  {
+   "apto": 1,
+   "estancia": "salon",
+   "nombre": "a1-espejo",
+   "origen": "hab2-04",
+   "alt": "Un espejo grande con marco de madera que refleja el aparador del salón",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.86,
+   "fuente": "ref/origen/mrplan/hab2-04.jpg"
+  },
+  {
+   "apto": 1,
+   "estancia": "dormitorios",
+   "nombre": "a1-dormitorio",
+   "origen": "hab2-02",
+   "alt": "Un dormitorio con dos camas y cabecero de madera oscura, con luz de la ventana",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.91,
+   "fuente": "ref/origen/mrplan/hab2-02.jpg"
+  },
+  {
+   "apto": 1,
+   "estancia": "bano",
+   "nombre": "a1-bano",
+   "origen": "hab2-05",
+   "alt": "El baño: bañera, azulejo terroso y toallas blancas",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.8,
+   "fuente": "ref/origen/mrplan/hab2-05.jpg"
+  },
+  {
+   "apto": 1,
+   "estancia": "jardin",
+   "nombre": "a1-ventana-jardin",
+   "origen": "hab2-01",
+   "alt": "Una ventana de madera abierta al jardín: césped y un muro de piedra",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.85,
+   "fuente": "ref/origen/mrplan/hab2-01.jpg"
+  },
+  {
+   "apto": 2,
+   "estancia": "salon",
+   "nombre": "a2-salon",
+   "origen": "hab3-07",
+   "alt": "El salón: mesa de comedor de madera torneada, sofá de flores y un cuadro de flores sobre la pared",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.94,
+   "fuente": "ref/origen/mrplan/hab3-07.jpg"
+  },
+  {
+   "apto": 2,
+   "estancia": "salon",
+   "nombre": "a2-aparador",
+   "origen": "hab3-08",
+   "alt": "El aparador de madera del salón, reflejado en un espejo, con una lámpara de cristal verde",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.99,
+   "fuente": "ref/origen/mrplan/hab3-08.jpg"
+  },
+  {
+   "apto": 2,
+   "estancia": "cocina",
+   "nombre": "a2-cocina",
+   "origen": "hab3-02",
+   "alt": "La cocina: horno y microondas empotrados, frigorífico y la puerta al pasillo",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.96,
+   "fuente": "ref/origen/mrplan/hab3-02.jpg"
+  },
+  {
+   "apto": 2,
+   "estancia": "dormitorios",
+   "nombre": "a2-dormitorio-1",
+   "origen": "hab3-01",
+   "alt": "Un dormitorio: cama con colcha de rayas, mesilla con lámpara y armario de madera con espejo",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.98,
+   "fuente": "ref/origen/mrplan/hab3-01.jpg"
+  },
+  {
+   "apto": 2,
+   "estancia": "dormitorios",
+   "nombre": "a2-dormitorio-2",
+   "origen": "hab3-05",
+   "alt": "El otro dormitorio: dos camas bajo un cabecero de madera y dos cuadros",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.89,
+   "fuente": "ref/origen/mrplan/hab3-05.jpg"
+  },
+  {
+   "apto": 2,
+   "estancia": "bano",
+   "nombre": "a2-bano-1",
+   "origen": "hab3-06",
+   "alt": "Un baño de azulejo terroso: bañera, inodoro, bidé y lavabo",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.94,
+   "fuente": "ref/origen/mrplan/hab3-06.jpg"
+  },
+  {
+   "apto": 2,
+   "estancia": "bano",
+   "nombre": "a2-bano-2",
+   "origen": "hab3-03",
+   "alt": "El lavabo de cerámica sobre una encimera de madera, en el otro baño",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.95,
+   "fuente": "ref/origen/mrplan/hab3-03.jpg"
+  },
+  {
+   "apto": 2,
+   "estancia": "pasillo",
+   "nombre": "a2-pasillo",
+   "origen": "hab3-04",
+   "alt": "El pasillo, con suelo de madera y las puertas de las habitaciones",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 1.01,
+   "fuente": "ref/origen/mrplan/hab3-04.jpg"
+  },
+  {
+   "apto": 3,
+   "estancia": "salon",
+   "nombre": "a3-comedor",
+   "origen": "hab4-03",
+   "alt": "El comedor: mesa y sillas de madera, un aparador con vitrina y la puerta de cristal al pasillo",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.88,
+   "fuente": "ref/origen/mrplan/hab4-03.jpg"
+  },
+  {
+   "apto": 3,
+   "estancia": "salon",
+   "nombre": "a3-orejero",
+   "origen": "hab4-08",
+   "alt": "Un sillón orejero de flores junto a la ventana, con una mesita de cristal",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.85,
+   "fuente": "ref/origen/mrplan/hab4-08.jpg"
+  },
+  {
+   "apto": 3,
+   "estancia": "salon",
+   "nombre": "a3-cuadro",
+   "origen": "hab4-02",
+   "alt": "Un bodegón de flores sobre la mesa del comedor, en la pared de color terracota",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.85,
+   "fuente": "ref/origen/mrplan/hab4-02.jpg"
+  },
+  {
+   "apto": 3,
+   "estancia": "cocina",
+   "nombre": "a3-cocina",
+   "origen": "hab4-07",
+   "alt": "La cocina: encimera blanca, tabla de cortar, fregadero y azulejos con cenefa de flores",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.85,
+   "fuente": "ref/origen/mrplan/hab4-07.jpg"
+  },
+  {
+   "apto": 3,
+   "estancia": "dormitorios",
+   "nombre": "a3-dormitorio-1",
+   "origen": "hab4-05",
+   "alt": "Un dormitorio de matrimonio con cabecero de madera y colcha de flores",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.82,
+   "fuente": "ref/origen/mrplan/hab4-05.jpg"
+  },
+  {
+   "apto": 3,
+   "estancia": "dormitorios",
+   "nombre": "a3-dormitorio-2",
+   "origen": "hab4-09",
+   "alt": "Otro dormitorio de matrimonio, con la ventana abierta al prado",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.83,
+   "fuente": "ref/origen/mrplan/hab4-09.jpg"
+  },
+  {
+   "apto": 3,
+   "estancia": "dormitorios",
+   "nombre": "a3-dormitorio-3",
+   "origen": "hab4-04",
+   "alt": "La puerta de un dormitorio abierta a la luz de su ventana",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.79,
+   "fuente": "ref/origen/mrplan/hab4-04.jpg"
+  },
+  {
+   "apto": 3,
+   "estancia": "balcon",
+   "nombre": "a3-balcon",
+   "origen": "hab4-06",
+   "alt": "Una puerta-ventana con balcón de hierro sobre el jardín",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.84,
+   "fuente": "ref/origen/mrplan/hab4-06.jpg"
+  },
+  {
+   "apto": 3,
+   "estancia": "bano",
+   "nombre": "a3-bano",
+   "origen": "hab4-01",
+   "alt": "Un baño: mampara de cristal, dos lavabos, azulejo blanco con cenefa y ventana de madera",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.8,
+   "fuente": "ref/origen/mrplan/hab4-01.jpg"
+  },
+  {
+   "apto": 4,
+   "estancia": "salon",
+   "nombre": "a4-salon",
+   "origen": "hab5-05",
+   "alt": "El salón: sofá y sillón de cuadros, mesa baja de madera y la ventana con su cortina",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.68,
+   "fuente": "ref/origen/mrplan/hab5-05.jpg"
+  },
+  {
+   "apto": 4,
+   "estancia": "salon",
+   "nombre": "a4-comedor",
+   "origen": "hab5-07",
+   "alt": "El comedor: mesa redonda de cristal y cuatro sillas de madera",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.77,
+   "fuente": "ref/origen/mrplan/hab5-07.jpg"
+  },
+  {
+   "apto": 4,
+   "estancia": "cocina",
+   "nombre": "a4-cocina",
+   "origen": "hab5-08",
+   "alt": "La cocina, blanca, con la ventana al fondo",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 1.22,
+   "fuente": "ref/origen/mrplan/hab5-08.jpg"
+  },
+  {
+   "apto": 4,
+   "estancia": "dormitorios",
+   "nombre": "a4-dormitorio-1",
+   "origen": "hab5-06",
+   "alt": "Un dormitorio de matrimonio con cabecero de madera y dos cuadros",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.79,
+   "fuente": "ref/origen/mrplan/hab5-06.jpg"
+  },
+  {
+   "apto": 4,
+   "estancia": "dormitorios",
+   "nombre": "a4-dormitorio-2",
+   "origen": "hab5-04",
+   "alt": "La puerta de un dormitorio abierta: una cama con cabecero tallado y lámpara roja",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.88,
+   "fuente": "ref/origen/mrplan/hab5-04.jpg"
+  },
+  {
+   "apto": 4,
+   "estancia": "bano",
+   "nombre": "a4-bano-1",
+   "origen": "hab5-02",
+   "alt": "El baño: lavabo blanco, bañera con mampara y azulejo de piedra",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.9,
+   "fuente": "ref/origen/mrplan/hab5-02.jpg"
+  },
+  {
+   "apto": 4,
+   "estancia": "bano",
+   "nombre": "a4-bano-2",
+   "origen": "hab5-03",
+   "alt": "El lavabo del otro baño, con azulejo terroso",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.87,
+   "fuente": "ref/origen/mrplan/hab5-03.jpg"
+  },
+  {
+   "apto": 4,
+   "estancia": "pasillo",
+   "nombre": "a4-pasillo",
+   "origen": "hab5-01",
+   "alt": "El pasillo, con suelo de madera y las puertas de madera abiertas",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.86,
+   "fuente": "ref/origen/mrplan/hab5-01.jpg"
+  },
+  {
+   "apto": 5,
+   "estancia": "salon",
+   "nombre": "a5-salon",
+   "origen": "hab6-04",
+   "alt": "El salón bajo cubierta: sofá y sillón rojos, televisión, una mesa con dos sillas y la luz de la ventana de tejado",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.95,
+   "fuente": "ref/origen/mrplan/hab6-04.jpg"
+  },
+  {
+   "apto": 5,
+   "estancia": "salon",
+   "nombre": "a5-cuadro",
+   "origen": "hab6-07",
+   "alt": "Una mesa de madera bajo un cuadro grande de hojas verdes",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.72,
+   "fuente": "ref/origen/mrplan/hab6-07.jpg"
+  },
+  {
+   "apto": 5,
+   "estancia": "cocina",
+   "nombre": "a5-cocina",
+   "origen": "hab6-05",
+   "alt": "La cocina bajo la pendiente del tejado, con su ventana de tejado y un carrito de madera",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.78,
+   "fuente": "ref/origen/mrplan/hab6-05.jpg"
+  },
+  {
+   "apto": 5,
+   "estancia": "dormitorios",
+   "nombre": "a5-dormitorio-1",
+   "origen": "hab6-03",
+   "alt": "Un dormitorio con dos camas bajo el techo inclinado y una ventana de tejado",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.83,
+   "fuente": "ref/origen/mrplan/hab6-03.jpg"
+  },
+  {
+   "apto": 5,
+   "estancia": "dormitorios",
+   "nombre": "a5-dormitorio-2",
+   "origen": "hab6-06",
+   "alt": "El otro dormitorio, abuhardillado: una cama, un sillón rojo y una ventana de madera",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.94,
+   "fuente": "ref/origen/mrplan/hab6-06.jpg"
+  },
+  {
+   "apto": 5,
+   "estancia": "dormitorios",
+   "nombre": "a5-dormitorio-3",
+   "origen": "hab6-02",
+   "alt": "Una cama con colcha de flores blancas, lámpara y cuadros",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.88,
+   "fuente": "ref/origen/mrplan/hab6-02.jpg"
+  },
+  {
+   "apto": 5,
+   "estancia": "bano",
+   "nombre": "a5-bano",
+   "origen": "hab6-01",
+   "alt": "El baño bajo la ventana de tejado: lavabo oscuro, bidé y azulejo claro",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.86,
+   "fuente": "ref/origen/mrplan/hab6-01.jpg"
+  },
+  {
+   "apto": 6,
+   "estancia": "salon",
+   "nombre": "a6-salon",
+   "origen": "hab7-05",
+   "alt": "El salón abuhardillado: un sofá de flores, un sillón y una lámpara de pie bajo la ventana",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.86,
+   "fuente": "ref/origen/mrplan/hab7-05.jpg"
+  },
+  {
+   "apto": 6,
+   "estancia": "cocina",
+   "nombre": "a6-cocina",
+   "origen": "hab7-04",
+   "alt": "La cocina en L con muebles de madera, placa, cafetera y suelo de baldosa oscura",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.82,
+   "fuente": "ref/origen/mrplan/hab7-04.jpg"
+  },
+  {
+   "apto": 6,
+   "estancia": "dormitorios",
+   "nombre": "a6-dormitorio",
+   "origen": "hab7-02",
+   "alt": "El dormitorio: dos camas bajo el techo inclinado y la ventana de tejado",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.87,
+   "fuente": "ref/origen/mrplan/hab7-02.jpg"
+  },
+  {
+   "apto": 6,
+   "estancia": "dormitorios",
+   "nombre": "a6-armario",
+   "origen": "hab7-03",
+   "alt": "Un armario de madera oscura con espejo que refleja la ventana de la buhardilla",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.74,
+   "fuente": "ref/origen/mrplan/hab7-03.jpg"
+  },
+  {
+   "apto": 6,
+   "estancia": "bano",
+   "nombre": "a6-bano",
+   "origen": "hab7-01",
+   "alt": "El baño: lavabo, bidé y la bañera bajo la ventana de tejado",
+   "ancho": 1600,
+   "alto": 1200,
+   "anchos": [
+    {
+     "w": 800,
+     "h": 600
+    },
+    {
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "nitidez": 0.78,
+   "fuente": "ref/origen/mrplan/hab7-01.jpg"
+  }
+ ],
+ "fachada": {
+  "apto": 0,
+  "estancia": "parada-2",
+  "nombre": "fachada",
+  "origen": "ruta:ref/origen/mrplan/hab1-10.jpg",
+  "alt": "",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   {
+    "w": 800,
+    "h": 600
+   },
+   {
+    "w": 1600,
+    "h": 1200
+   }
+  ],
+  "nitidez": 0.59,
+  "fuente": "ref/origen/mrplan/hab1-10.jpg"
+ }
+}

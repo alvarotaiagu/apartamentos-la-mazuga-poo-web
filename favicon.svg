@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- El emblema de su rótulo, simplificado para 16-32 px: cielo, la roca, el prado y la ría entre dos orillas -->
+  <rect width="64" height="64" rx="14" fill="#fff"/>
+  <path d="M6 8h52v16c-14-2-34 4-52 1z" fill="#5cb2ff"/>
+  <path d="M6 29c8-3 15-2 20 2s-1 9-6 12c10 1 24-4 38-3v14H6z" fill="#026cda"/>
+  <path d="M6 31c7-2 12-1 15 2s-2 7-6 9H6z" fill="#63a12a"/>
+  <path d="M27 45c8-6 18-11 31-12v14c-12 1-22 1-31-2z" fill="#96c10f"/>
+  <path d="M36 14c4-4 12-3 14 2 2 6-2 12-8 13-5 1-9-3-9-8 0-3 1-5 3-7z" fill="#69756f"/>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "Apartamentos La Mazuga · Poo de Llanes",
+  "short_name": "La Mazuga",
+  "lang": "es",
+  "start_url": "index.html",
+  "display": "browser",
+  "background_color": "#0e1615",
+  "theme_color": "#0e1615",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,846 @@
+{
+ "inventado": true,
+ "aviso": "Esquema orientativo hecho con sus fotos, sin plano.",
+ "nota": "Esquema ORIENTATIVO de un bloque (los dos son gemelos) hecho sin plano ni croquis (2026-12-09). Lo que SÍ sale de fuera y de las fotos: la caja del bloque y sus dos alas (Catastro), las tres plantas, dos apartamentos por planta y la escalera común que entra por la puerta norte (DATOS), los miradores, balcones, buhardillas y ventanas de tejado (data/conjunto.json), qué tiene cada apartamento (dormitorios, camas, baños, plazas: DATOS) y cómo son sus estancias (sus fotos). Lo INVENTADO: qué apartamento va a cada lado, el reparto de cada planta, las medidas de cada estancia, dónde van las camas y los muebles, y que no haya puertas. Al llegar el croquis de la dueña, solo cambia este fichero (js/dentro.js no). Coordenadas en metros, por dentro de la caja del bloque: x de oeste (0) a este (13,91), z de sur (0, la fachada del jardín) a norte (8,98); las alas salen por x < 0 y x > 13,91.",
+ "medidas": {
+  "largo": 13.91,
+  "fondo": 8.98,
+  "muro": 0.3,
+  "tabique": 0.1,
+  "forjado": 0.22,
+  "plantas": {
+   "baja": 0,
+   "primera": 3.35,
+   "segunda": 6.45
+  },
+  "altoPlanta": 2.9,
+  "corte": 1.05,
+  "bajoCubierta": {
+   "rodilla": 0.58,
+   "cumbrera": 3.09,
+   "pendiente": 0.559,
+   "nota": "techo de la segunda planta: el plano del tejado (data/conjunto.json) menos 0,3 m de cubierta, sobre su suelo"
+  },
+  "subir": 2.3,
+  "retirar": 1.2,
+  "alas": [
+   {
+    "x0": -3.25,
+    "x1": 0,
+    "z0": 2.25,
+    "z1": 6.73
+   },
+   {
+    "x0": 13.91,
+    "x1": 17.17,
+    "z0": 2.26,
+    "z1": 6.74
+   }
+  ],
+  "panelNorte": {
+   "x0": 4.25,
+   "x1": 9.64,
+   "vuelo": 0.5,
+   "puerta": [
+    7.43,
+    9.43
+   ]
+  },
+  "miradores": [
+   {
+    "x0": 3.28,
+    "x1": 6.63,
+    "vuelo": 0.8
+   },
+   {
+    "x0": 7.28,
+    "x1": 10.63,
+    "vuelo": 0.8
+   }
+  ],
+  "balcones": [
+   {
+    "x0": 1.41,
+    "x1": 2.41
+   },
+   {
+    "x0": 11.5,
+    "x1": 12.5
+   }
+  ],
+  "buhardillas": [
+   {
+    "x0": 3.48,
+    "x1": 5.28,
+    "z0": 0.27
+   },
+   {
+    "x0": 8.65,
+    "x1": 10.45,
+    "z0": 0.27
+   }
+  ],
+  "ventanasTejado": {
+   "sur": [
+    1.95,
+    11.96
+   ],
+   "norte": [
+    4.18,
+    8.48,
+    10.98
+   ]
+  },
+  "fuente": "data/conjunto.json pasado a este marco (x = u − 6,72; z = −1,70 − v). Las alturas de planta son las deducidas allí (forjados a 3,35 y 6,45 m)"
+ },
+ "comunes": [
+  {
+   "id": "escalera",
+   "nombre": "Escalera común",
+   "rect": [
+    5.4,
+    5.75,
+    9.5,
+    8.98
+   ],
+   "nota": "entra por la puerta de madera del paño norte y sube a las tres plantas (DATOS: se entra por la escalera común)"
+  },
+  {
+   "id": "rellano",
+   "nombre": "Rellano",
+   "rect": [
+    5.4,
+    4.5,
+    9.5,
+    5.65
+   ]
+  }
+ ],
+ "colores": {
+  "madera": "#9a6b45",
+  "baldosa": "#cfc6b6",
+  "fuera": "#c46848",
+  "zocalo": "#9da4a8",
+  "forjado": "#4b3a30",
+  "yeso": "#efe8dc",
+  "techo": "#c79d72",
+  "mirador": "#8d5a1b"
+ },
+ "apartamentos": [
+  {
+   "n": 1,
+   "planta": "baja",
+   "lado": "oeste",
+   "dormitorios": 2,
+   "plazas": 4,
+   "camas": "una de matrimonio de 135 y dos de 105",
+   "banos": 2,
+   "fuera": "salida directa al jardín por la puerta acristalada",
+   "estancias": [
+    {
+     "id": "a1-salon",
+     "nombre": "Salón-comedor",
+     "rotulo": "Salón",
+     "tipo": "salon",
+     "rect": [
+      2.9,
+      0,
+      6.96,
+      4.4
+     ],
+     "foto": "a1-salon",
+     "fotos": [
+      "a1-comedor",
+      "a1-espejo"
+     ],
+     "suelo": "madera",
+     "sofa": "#a8342c"
+    },
+    {
+     "id": "a1-cocina",
+     "nombre": "Cocina",
+     "rotulo": "Cocina",
+     "tipo": "cocina",
+     "rect": [
+      0,
+      0,
+      2.8,
+      4.4
+     ],
+     "foto": null,
+     "suelo": "baldosa"
+    },
+    {
+     "id": "a1-pasillo",
+     "nombre": "Pasillo",
+     "rotulo": "Pasillo",
+     "tipo": "pasillo",
+     "rect": [
+      0,
+      4.5,
+      5.4,
+      5.65
+     ],
+     "foto": null,
+     "suelo": "madera"
+    },
+    {
+     "id": "a1-matrimonio",
+     "nombre": "Dormitorio de matrimonio",
+     "rotulo": "Matrimonio",
+     "tipo": "dormitorio",
+     "rect": [
+      0,
+      5.75,
+      2.6,
+      8.98
+     ],
+     "foto": null,
+     "suelo": "madera",
+     "camas": [
+      1.35
+     ],
+     "cabecero": "s",
+     "colcha": "#d9c7a0"
+    },
+    {
+     "id": "a1-bano",
+     "nombre": "Baño",
+     "rotulo": "Baño",
+     "tipo": "bano",
+     "rect": [
+      2.7,
+      5.75,
+      3.95,
+      8.98
+     ],
+     "foto": "a1-bano",
+     "suelo": "baldosa"
+    },
+    {
+     "id": "a1-bano-2",
+     "nombre": "Segundo baño",
+     "rotulo": "Baño 2",
+     "tipo": "bano",
+     "rect": [
+      4.05,
+      5.75,
+      5.3,
+      8.98
+     ],
+     "foto": null,
+     "suelo": "baldosa"
+    },
+    {
+     "id": "a1-dormitorio",
+     "nombre": "Dormitorio de dos camas",
+     "rotulo": "Dos camas",
+     "tipo": "dormitorio",
+     "rect": [
+      -3.25,
+      2.25,
+      0,
+      6.73
+     ],
+     "foto": "a1-dormitorio",
+     "fotos": [
+      "a1-ventana-jardin"
+     ],
+     "suelo": "madera",
+     "camas": [
+      1.05,
+      1.05
+     ],
+     "cabecero": "e",
+     "colcha": "#b9a27a"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "planta": "baja",
+   "lado": "este",
+   "dormitorios": 2,
+   "plazas": 4,
+   "camas": "una de matrimonio de 150 y dos de 105",
+   "banos": 2,
+   "fuera": "salida directa al jardín por la puerta acristalada",
+   "estancias": [
+    {
+     "id": "a2-salon",
+     "nombre": "Salón-comedor",
+     "rotulo": "Salón",
+     "tipo": "salon",
+     "rect": [
+      6.96,
+      0,
+      11.01,
+      4.4
+     ],
+     "foto": "a2-salon",
+     "fotos": [
+      "a2-aparador"
+     ],
+     "suelo": "madera",
+     "sofa": "#b2463a"
+    },
+    {
+     "id": "a2-cocina",
+     "nombre": "Cocina",
+     "rotulo": "Cocina",
+     "tipo": "cocina",
+     "rect": [
+      11.11,
+      0,
+      13.91,
+      4.4
+     ],
+     "foto": "a2-cocina",
+     "suelo": "baldosa"
+    },
+    {
+     "id": "a2-pasillo",
+     "nombre": "Pasillo",
+     "rotulo": "Pasillo",
+     "tipo": "pasillo",
+     "rect": [
+      9.6,
+      4.5,
+      13.91,
+      5.65
+     ],
+     "foto": "a2-pasillo",
+     "suelo": "madera"
+    },
+    {
+     "id": "a2-dormitorio-1",
+     "nombre": "Dormitorio de matrimonio",
+     "rotulo": "Matrimonio",
+     "tipo": "dormitorio",
+     "rect": [
+      11.31,
+      5.75,
+      13.91,
+      8.98
+     ],
+     "foto": "a2-dormitorio-1",
+     "suelo": "madera",
+     "camas": [
+      1.5
+     ],
+     "cabecero": "s",
+     "colcha": "#c9b48c"
+    },
+    {
+     "id": "a2-bano-1",
+     "nombre": "Baño",
+     "rotulo": "Baño",
+     "tipo": "bano",
+     "rect": [
+      10.06,
+      5.75,
+      11.21,
+      8.98
+     ],
+     "foto": "a2-bano-1",
+     "suelo": "baldosa"
+    },
+    {
+     "id": "a2-dormitorio-2",
+     "nombre": "Dormitorio de dos camas",
+     "rotulo": "Dos camas",
+     "tipo": "dormitorio",
+     "rect": [
+      13.91,
+      2.26,
+      17.17,
+      5.3
+     ],
+     "foto": "a2-dormitorio-2",
+     "suelo": "madera",
+     "camas": [
+      1.05,
+      1.05
+     ],
+     "cabecero": "o",
+     "colcha": "#c7b089"
+    },
+    {
+     "id": "a2-bano-2",
+     "nombre": "Segundo baño",
+     "rotulo": "Baño 2",
+     "tipo": "bano",
+     "rect": [
+      13.91,
+      5.4,
+      17.17,
+      6.74
+     ],
+     "foto": "a2-bano-2",
+     "suelo": "baldosa"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "planta": "primera",
+   "lado": "oeste",
+   "dormitorios": 3,
+   "plazas": 6,
+   "camas": "una de 150, una de 135 y dos de 105",
+   "banos": 2,
+   "fuera": "el salón en el mirador; vistas al jardín y la piscina",
+   "estancias": [
+    {
+     "id": "a3-salon",
+     "nombre": "Salón-comedor con el mirador",
+     "rotulo": "Salón y mirador",
+     "tipo": "salon",
+     "rect": [
+      2.9,
+      0,
+      6.96,
+      4.4
+     ],
+     "foto": "a3-comedor",
+     "fotos": [
+      "a3-orejero",
+      "a3-cuadro"
+     ],
+     "suelo": "madera",
+     "sofa": "#a52a2a",
+     "mirador": true
+    },
+    {
+     "id": "a3-dormitorio-1",
+     "nombre": "Dormitorio con balcón",
+     "rotulo": "Con balcón",
+     "tipo": "dormitorio",
+     "rect": [
+      0,
+      0,
+      2.8,
+      4.4
+     ],
+     "foto": "a3-dormitorio-1",
+     "fotos": [
+      "a3-balcon"
+     ],
+     "suelo": "madera",
+     "camas": [
+      1.5
+     ],
+     "cabecero": "n",
+     "colcha": "#c66f6a",
+     "balcon": true
+    },
+    {
+     "id": "a3-pasillo",
+     "nombre": "Pasillo",
+     "rotulo": "Pasillo",
+     "tipo": "pasillo",
+     "rect": [
+      0,
+      4.5,
+      5.4,
+      5.65
+     ],
+     "foto": null,
+     "suelo": "madera"
+    },
+    {
+     "id": "a3-dormitorio-2",
+     "nombre": "Dormitorio de matrimonio",
+     "rotulo": "Matrimonio",
+     "tipo": "dormitorio",
+     "rect": [
+      0,
+      5.75,
+      2.6,
+      8.98
+     ],
+     "foto": "a3-dormitorio-2",
+     "suelo": "madera",
+     "camas": [
+      1.35
+     ],
+     "cabecero": "s",
+     "colcha": "#e2d7c0"
+    },
+    {
+     "id": "a3-bano",
+     "nombre": "Baño",
+     "rotulo": "Baño",
+     "tipo": "bano",
+     "rect": [
+      2.7,
+      5.75,
+      3.95,
+      8.98
+     ],
+     "foto": "a3-bano",
+     "suelo": "baldosa"
+    },
+    {
+     "id": "a3-cocina",
+     "nombre": "Cocina",
+     "rotulo": "Cocina",
+     "tipo": "cocina",
+     "rect": [
+      4.05,
+      5.75,
+      5.3,
+      8.98
+     ],
+     "foto": "a3-cocina",
+     "suelo": "baldosa"
+    },
+    {
+     "id": "a3-dormitorio-3",
+     "nombre": "Dormitorio de dos camas",
+     "rotulo": "Dos camas",
+     "tipo": "dormitorio",
+     "rect": [
+      -3.25,
+      2.25,
+      0,
+      5.3
+     ],
+     "foto": "a3-dormitorio-3",
+     "suelo": "madera",
+     "camas": [
+      1.05,
+      1.05
+     ],
+     "cabecero": "e",
+     "colcha": "#9c6b4e"
+    },
+    {
+     "id": "a3-bano-2",
+     "nombre": "Baño del dormitorio",
+     "rotulo": "Baño 2",
+     "tipo": "bano",
+     "rect": [
+      -3.25,
+      5.4,
+      0,
+      6.73
+     ],
+     "foto": null,
+     "suelo": "baldosa"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "planta": "primera",
+   "lado": "este",
+   "dormitorios": 2,
+   "plazas": 4,
+   "camas": "una de 135 y dos de 105",
+   "banos": 2,
+   "fuera": "el salón en el mirador; vistas al jardín y la piscina",
+   "estancias": [
+    {
+     "id": "a4-salon",
+     "nombre": "Salón-comedor con el mirador",
+     "rotulo": "Salón y mirador",
+     "tipo": "salon",
+     "rect": [
+      6.96,
+      0,
+      11.01,
+      4.4
+     ],
+     "foto": "a4-salon",
+     "fotos": [
+      "a4-comedor"
+     ],
+     "suelo": "madera",
+     "sofa": "#7a6a5a",
+     "mirador": true
+    },
+    {
+     "id": "a4-cocina",
+     "nombre": "Cocina",
+     "rotulo": "Cocina",
+     "tipo": "cocina",
+     "rect": [
+      11.11,
+      0,
+      13.91,
+      4.4
+     ],
+     "foto": "a4-cocina",
+     "suelo": "baldosa",
+     "balcon": true
+    },
+    {
+     "id": "a4-pasillo",
+     "nombre": "Pasillo",
+     "rotulo": "Pasillo",
+     "tipo": "pasillo",
+     "rect": [
+      9.6,
+      4.5,
+      13.91,
+      5.65
+     ],
+     "foto": "a4-pasillo",
+     "suelo": "madera"
+    },
+    {
+     "id": "a4-dormitorio-1",
+     "nombre": "Dormitorio de matrimonio",
+     "rotulo": "Matrimonio",
+     "tipo": "dormitorio",
+     "rect": [
+      11.31,
+      5.75,
+      13.91,
+      8.98
+     ],
+     "foto": "a4-dormitorio-1",
+     "suelo": "madera",
+     "camas": [
+      1.35
+     ],
+     "cabecero": "s",
+     "colcha": "#cdbb98"
+    },
+    {
+     "id": "a4-bano-1",
+     "nombre": "Baño",
+     "rotulo": "Baño",
+     "tipo": "bano",
+     "rect": [
+      10.06,
+      5.75,
+      11.21,
+      8.98
+     ],
+     "foto": "a4-bano-1",
+     "suelo": "baldosa"
+    },
+    {
+     "id": "a4-dormitorio-2",
+     "nombre": "Dormitorio de dos camas",
+     "rotulo": "Dos camas",
+     "tipo": "dormitorio",
+     "rect": [
+      13.91,
+      2.26,
+      17.17,
+      5.3
+     ],
+     "foto": "a4-dormitorio-2",
+     "suelo": "madera",
+     "camas": [
+      1.05,
+      1.05
+     ],
+     "cabecero": "o",
+     "colcha": "#b8a07a"
+    },
+    {
+     "id": "a4-bano-2",
+     "nombre": "Segundo baño",
+     "rotulo": "Baño 2",
+     "tipo": "bano",
+     "rect": [
+      13.91,
+      5.4,
+      17.17,
+      6.74
+     ],
+     "foto": "a4-bano-2",
+     "suelo": "baldosa"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "planta": "segunda",
+   "lado": "oeste",
+   "dormitorios": 2,
+   "plazas": 4,
+   "camas": "dos dormitorios con dos camas de 90",
+   "banos": 1,
+   "fuera": "abuhardillado, con la buhardilla y ventanas de tejado",
+   "estancias": [
+    {
+     "id": "a5-salon",
+     "nombre": "Salón-comedor bajo la buhardilla",
+     "rotulo": "Salón",
+     "tipo": "salon",
+     "rect": [
+      2.6,
+      0.9,
+      6.955,
+      5.65
+     ],
+     "foto": "a5-salon",
+     "fotos": [
+      "a5-cuadro"
+     ],
+     "suelo": "madera",
+     "sofa": "#a3262a"
+    },
+    {
+     "id": "a5-dormitorio-1",
+     "nombre": "Dormitorio de dos camas",
+     "rotulo": "Dos camas",
+     "tipo": "dormitorio",
+     "rect": [
+      0,
+      0.9,
+      2.5,
+      4.4
+     ],
+     "foto": "a5-dormitorio-1",
+     "suelo": "madera",
+     "camas": [
+      0.9,
+      0.9
+     ],
+     "cabecero": "o",
+     "colcha": "#d8cfbf"
+    },
+    {
+     "id": "a5-dormitorio-2",
+     "nombre": "Dormitorio de dos camas",
+     "rotulo": "Dos camas",
+     "tipo": "dormitorio",
+     "rect": [
+      0,
+      4.5,
+      2.5,
+      8.08
+     ],
+     "foto": "a5-dormitorio-2",
+     "fotos": [
+      "a5-dormitorio-3"
+     ],
+     "suelo": "madera",
+     "camas": [
+      0.9,
+      0.9
+     ],
+     "cabecero": "e",
+     "colcha": "#efe9dc"
+    },
+    {
+     "id": "a5-cocina",
+     "nombre": "Cocina",
+     "rotulo": "Cocina",
+     "tipo": "cocina",
+     "rect": [
+      2.6,
+      5.75,
+      4.3,
+      8.08
+     ],
+     "foto": "a5-cocina",
+     "suelo": "baldosa"
+    },
+    {
+     "id": "a5-bano",
+     "nombre": "Baño",
+     "rotulo": "Baño",
+     "tipo": "bano",
+     "rect": [
+      4.4,
+      5.75,
+      5.3,
+      8.08
+     ],
+     "foto": "a5-bano",
+     "suelo": "baldosa"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "planta": "segunda",
+   "lado": "este",
+   "dormitorios": 1,
+   "plazas": 2,
+   "camas": "dos camas de 90",
+   "banos": 1,
+   "fuera": "abuhardillado, con la buhardilla y ventanas de tejado",
+   "estancias": [
+    {
+     "id": "a6-salon",
+     "nombre": "Salón bajo la buhardilla",
+     "rotulo": "Salón",
+     "tipo": "salon",
+     "rect": [
+      6.955,
+      0.9,
+      11.31,
+      5.65
+     ],
+     "foto": "a6-salon",
+     "suelo": "madera",
+     "sofa": "#b0503c"
+    },
+    {
+     "id": "a6-dormitorio",
+     "nombre": "Dormitorio de dos camas",
+     "rotulo": "Dos camas",
+     "tipo": "dormitorio",
+     "rect": [
+      11.41,
+      0.9,
+      13.91,
+      4.4
+     ],
+     "foto": "a6-dormitorio",
+     "fotos": [
+      "a6-armario"
+     ],
+     "suelo": "madera",
+     "camas": [
+      0.9,
+      0.9
+     ],
+     "cabecero": "e",
+     "colcha": "#d3c4a6"
+    },
+    {
+     "id": "a6-cocina",
+     "nombre": "Cocina",
+     "rotulo": "Cocina",
+     "tipo": "cocina",
+     "rect": [
+      11.41,
+      4.5,
+      13.91,
+      8.08
+     ],
+     "foto": "a6-cocina",
+     "suelo": "baldosa"
+    },
+    {
+     "id": "a6-bano",
+     "nombre": "Baño",
+     "rotulo": "Baño",
+     "tipo": "bano",
+     "rect": [
+      9.6,
+      5.75,
+      11.31,
+      8.08
+     ],
+     "foto": "a6-bano",
+     "suelo": "baldosa"
+    }
+   ]
+  }
+ ],
+ "fuentes": {
+  "reparto": "inventado: los impares al oeste y los pares al este (como las luces de noche del 3D); la escalera en el centro, detrás del paño norte; los salones al jardín (sur) con las puertas acristaladas o los miradores; dormitorios y baños al norte y en las alas",
+  "fotos": "cada estancia abre su foto de la galería (data/fotos.json); las que no tienen foto propia (por ejemplo, la cocina del nº 1) no abren nada",
+  "camas": "DATOS (tabla de apartamentos): tamaños de las camas; dónde va cada una, inventado. Colchas: el color de sus fotos, a ojo"
+ }
+}

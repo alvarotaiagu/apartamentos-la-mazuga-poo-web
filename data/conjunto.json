@@ -1,0 +1,1380 @@
+{
+ "nota": "El conjunto de La Mazuga (Poo de Llanes): dos bloques gemelos, la recepción, el patio, la piscina y el jardín. Marco del BLOQUE: u a lo largo de las caras largas (hacia 119,8°, ESE), v hacia fuera de la fachada del jardín (hacia 209,8°, SSO), y arriba desde el suelo de la terraza sur. Las medidas de los bloques van en u, v del bloque ESTE; el oeste es el mismo modelo trasladado (bloques.oeste.du, dv). Paso a la huella (data/conjunto-huella.json, x este, z sur): x = u·U[0] + v·V[0], z = u·U[1] + v·V[1]. Todo en metros. Cada cosa lleva «fuente»; lo que no sale en ninguna foto lleva \"deducido\": true y su razón. Tras cambiar este fichero: node scripts/casa-datos.mjs (regenera js/mundo/casa/datos.js). Ver CASA.md.",
+ "medido": "2026-12-09",
+ "bloqueCliente": null,
+ "bloqueClienteNota": "«oeste» | «este» | null. Mientras sea null, ningún bloque se distingue en nada (decisión 2 del ENCARGO). Cuando la dueña lo confirme se cambia este dato y nada más: casa.js lo lee (ver «Para Mundo y Web» en CASA.md), pero hoy NO lo usa para resaltar nada; lo único preparado es `casa.bloque(nombre)` para quien lo necesite.",
+ "marco": {
+  "rumbo_u_grados": 119.8,
+  "U": [
+   0.867765,
+   0.496974
+  ],
+  "V": [
+   -0.496974,
+   0.867765
+  ],
+  "giroY": -0.520108,
+  "fuente": "Catastro INSPIRE: eje mayor de los dos núcleos a 119,8° (data/conjunto-huella.json, eje_mayor_rumbo_grados). giroY = rotación de Three (en radianes) del grupo local respecto a la huella."
+ },
+ "bloques": {
+  "este": {
+   "du": 0,
+   "dv": 0,
+   "parcela": "5898732UP5059N",
+   "recepcion": true
+  },
+  "oeste": {
+   "du": -26.63,
+   "dv": 10.9,
+   "parcela": "5898733UP5059N",
+   "recepcion": false,
+   "fuente": "Catastro: el núcleo oeste es el este trasladado (u −26,63, v +10,90; diferencias < 2 cm). Lo visto en un bloque vale para el otro (deducido: son gemelos)."
+  }
+ },
+ "planta": {
+  "caja": {
+   "u0": 6.72,
+   "u1": 20.63,
+   "v0": -10.68,
+   "v1": -1.7,
+   "fuente": "Catastro: el núcleo de 3 plantas (bajo cubierta) más las franjas de 2 plantas norte y sur forman una caja de 13,91 × 8,98 m. La «3.ª planta» del Catastro es la parte del bajo cubierta con altura: los dos salientes sur son las buhardillas y el norte, el paño de sillería."
+  },
+  "alaEste": {
+   "u0": 20.63,
+   "u1": 23.89,
+   "v0": -8.44,
+   "v1": -3.96,
+   "fuente": "Catastro part6 (2 plantas, 14,5 m²)"
+  },
+  "alaOeste": {
+   "u0": 3.47,
+   "u1": 6.72,
+   "v0": -8.43,
+   "v1": -3.95,
+   "fuente": "Catastro part2 (2 plantas, 14,6 m²)"
+  },
+  "panelNorte": {
+   "u0": 10.97,
+   "u1": 16.36,
+   "v0": -11.18,
+   "vuelo": 0.5,
+   "fuente": "Catastro part7 + part5: el saliente norte de 5,39 m y 0,5 m de vuelo; en la foto (recepcion-01, portada-recepcion), el paño de sillería de arriba abajo con el mirador y la puerta"
+  },
+  "muro": 0.3,
+  "muroNota": "grueso del muro para las mochetas (0,3 m: revoco sobre bloque; deducido, las fotos solo enseñan unos 0,15–0,2 m de mocheta)"
+ },
+ "alturas": {
+  "zocalo": {
+   "valor": 3.24,
+   "fuente": "ajuste de la cámara de hab1-10 (esquinas SE y SO del núcleo y del ala, error 7 px) y recepcion-01; la sillería del zócalo ocupa toda la planta baja"
+  },
+  "alero": {
+   "valor": 7.16,
+   "fuente": "ajuste de la cámara de hab1-10: tope del muro del núcleo bajo la cornisa"
+  },
+  "aleroAla": {
+   "valor": 6.08,
+   "fuente": "ajuste de la cámara de hab1-10: tope del muro del ala este"
+  },
+  "cumbrera": {
+   "valor": 9.85,
+   "fuente": "vértice del hastial este en la lámina de hab1-10 (y en la proyección de la foto: (1102, 100) contra (1110, 95) medido); pendiente que sale: 0,59 (30,5°)"
+  },
+  "cumbreraAla": {
+   "valor": 7.45,
+   "fuente": "encuentro del tejado del ala con el hastial en hab1-10 (proyección de la cámara ajustada, ±0,15 m); pendiente que sale ≈ 0,42"
+  },
+  "cornisa": {
+   "alto": 0.26,
+   "vuelo": 0.22,
+   "fuente": "exteriores-22 y recepcion-01 (banda gris bajo la teja)"
+  },
+  "vueloAlero": {
+   "valor": 0.45,
+   "fuente": "hab1-10 y exteriores-22: la teja vuela unos 0,45 m sobre el muro (0,2 m más allá de la cornisa)"
+  },
+  "vueloHastial": {
+   "valor": 0.3,
+   "fuente": "hab1-10: el remate del hastial vuela unos 0,3 m",
+   "deducido": false
+  },
+  "forjados": {
+   "valor": [
+    3.35,
+    6.45
+   ],
+   "deducido": true,
+   "razon": "No se ven. Primera planta: el umbral de las puertas de los balcones está a 3,45 m; bajo cubierta: las ventanas de los hastiales tienen el alféizar a 7,45 m (≈ 1 m sobre su suelo)."
+  },
+  "hilada": {
+   "valor": 0.327,
+   "fuente": "esquinales de la esquina SE en hab1-10: un diente cada 0,65 m (dos hiladas); 12 hiladas del zócalo al alero"
+  }
+ },
+ "sillar": {
+  "esquinalLargo": 0.32,
+  "esquinalCorto": 0.18,
+  "resalte": 0.025,
+  "zocaloHilada": 0.324,
+  "zocaloLargo": [
+   0.45,
+   0.95
+  ],
+  "fuente": "lámina norte (recepcion-01), lámina sur (exteriores-22) y esquina SE de hab1-10: esquinales alternos de 0,32 y 0,18 m; zócalo a hiladas de ~0,32 m (10 hiladas en 3,24 m), piezas de 0,45–0,95 m de largo (por la lámina norte)"
+ },
+ "colores": {
+  "revoco": {
+   "hex": "#c46848",
+   "fuente": "tono 18° (mediana de 6 muestras en hab1-10, exteriores-22, -30 y recepcion-01, entre 15° y 20°), saturación 0,52; luminosidad entre la cara al sol (#ce7446) y la de sombra (#805243). Muestras en ref/raw/casa-colores.json"
+  },
+  "revocoVaria": 0.05,
+  "sillar": {
+   "hex": [
+    "#9da4a8",
+    "#aab0b2",
+    "#8f979c",
+    "#b4b8b7",
+    "#979d9e",
+    "#a3a7a6"
+   ],
+   "fuente": "caliza gris azulada: sombra #788999 / #738293 / #6b7576, sol #dbdadf; tono 190–212°, saturación 0,05–0,14"
+  },
+  "cornisa": {
+   "hex": "#8e928d",
+   "fuente": "exteriores-22 (sombra #555844), aclarada como la sillería"
+  },
+  "teja": {
+   "hex": [
+    "#c8693c",
+    "#d27744",
+    "#bb5f37",
+    "#da834f",
+    "#ac5531",
+    "#c97047"
+   ],
+   "fuente": "hab1-10 al sol #d79f81 (quemada), exteriores-22 con juntas #78563d; tono 21–25°"
+  },
+  "madera": {
+   "hex": "#8d5a1b",
+   "fuente": "miradores en exteriores-22: #905812 y #8e6218 (madera barnizada, miel)"
+  },
+  "carpinteria": {
+   "hex": "#6e4224",
+   "fuente": "marcos de las ventanas en exteriores-22 y alaS de hab1-10 (marrón oscuro)"
+  },
+  "vidrio": {
+   "hex": "#56606a"
+  },
+  "visillo": {
+   "hex": "#d9d6cc",
+   "fuente": "visillos claros detrás de casi todos los cristales (exteriores-22, recepcion-01)"
+  },
+  "chapaMirador": {
+   "hex": "#8b908f",
+   "fuente": "tejadillo de los miradores (zinc/plomo) en exteriores-22"
+  },
+  "bajante": {
+   "hex": "#6b675f"
+  },
+  "hierro": {
+   "hex": "#2a2a2a"
+  },
+  "terraza": {
+   "hex": [
+    "#6f4638",
+    "#7f5244",
+    "#8c5e4f",
+    "#5d3a30",
+    "#7a4b3c"
+   ],
+   "fuente": "baldosa de las terrazas sur: hab1-11 #a89894 (mojada, al sol), hab1-10 #60453a (sombra); tono 12–17°"
+  },
+  "patioLosa": {
+   "hex": [
+    "#8d949b",
+    "#979ea4",
+    "#858c92",
+    "#9ba0a3"
+   ],
+   "fuente": "recepcion-01 #495a70 (sombra, cielo reflejado) y portada; losa gris"
+  },
+  "patioFranja": {
+   "hex": "#c9c5ad",
+   "fuente": "recepcion-01 #b9b69e"
+  },
+  "patioCanto": {
+   "hex": [
+    "#bdb6a0",
+    "#a9a08a",
+    "#cfc8b2",
+    "#968d79"
+   ],
+   "fuente": "recepcion-01 #dad7c5 al sol; canto rodado"
+  },
+  "chapa": {
+   "hex": "#6f767b",
+   "fuente": "cubierta de la recepción: gris oscuro en portada-recepcion (#bbc8d2 en recepcion-01 es el reflejo del cielo)"
+  },
+  "agua": {
+   "hex": "#3e8fc4",
+   "fuente": "hab1-16 #66a2d5 al sol"
+  },
+  "solarium": {
+   "hex": [
+    "#c8c6bd",
+    "#b9b8b0",
+    "#d4d1c6",
+    "#aeada6"
+   ],
+   "fuente": "losa irregular gris clara (piscina-01…09, hab1-16…19)"
+  },
+  "cesped": {
+   "hex": "#6e8a3a",
+   "fuente": "hab1-10 #81893c al sol"
+  },
+  "seto": {
+   "hex": "#3f5a2a"
+  },
+  "muroPiedra": {
+   "hex": [
+    "#b9b2a3",
+    "#a8a091",
+    "#c6bfb0",
+    "#9b9384"
+   ],
+   "fuente": "muros de mampostería clara (hab1-11, recepcion-01); deducido el despiece"
+  },
+  "interior": {
+   "hex": "#2b231e"
+  }
+ },
+ "fachadaSur": {
+  "plano": "v = -1.70 (cara), huecos en u",
+  "fuente": "lámina de exteriores-22 (casi de frente, homografía con las esquinas del núcleo) y láminas de hab1-10 (ref/casa-prueba/lamina-sur-*.jpg, ref/raw/casa-l-pb*.jpg). Simétrica respecto a u = 13,675 (centro del núcleo): las medidas de los dos lados se promedian (diferencias de 0,1–0,3 m)",
+  "centro": 13.675,
+  "huecos": [
+   {
+    "id": "s-pb-v1",
+    "tipo": "ventana",
+    "u0": 8.03,
+    "u1": 9.23,
+    "y0": 1.2,
+    "y1": 2.35,
+    "hojas": 2,
+    "recercado": true,
+    "luz": "apto1"
+   },
+   {
+    "id": "s-pb-p1",
+    "tipo": "puertaVidrio",
+    "u0": 10.4,
+    "u1": 12.95,
+    "y0": 0.05,
+    "y1": 2.55,
+    "hojas": 3,
+    "luz": "apto1",
+    "fuente": "hab1-11 (tres hojas con montante) y lámina pb1"
+   },
+   {
+    "id": "s-pb-p2",
+    "tipo": "puertaVidrio",
+    "u0": 14.4,
+    "u1": 16.95,
+    "y0": 0.05,
+    "y1": 2.55,
+    "hojas": 3,
+    "luz": "apto2"
+   },
+   {
+    "id": "s-pb-v2",
+    "tipo": "ventana",
+    "u0": 18.12,
+    "u1": 19.32,
+    "y0": 1.2,
+    "y1": 2.35,
+    "hojas": 2,
+    "recercado": true,
+    "luz": "apto2"
+   },
+   {
+    "id": "s-p1-b1",
+    "tipo": "balcon",
+    "u0": 8.13,
+    "u1": 9.13,
+    "y0": 3.45,
+    "y1": 5.65,
+    "hojas": 2,
+    "luz": "apto3"
+   },
+   {
+    "id": "s-p1-b2",
+    "tipo": "balcon",
+    "u0": 18.22,
+    "u1": 19.22,
+    "y0": 3.45,
+    "y1": 5.65,
+    "hojas": 2,
+    "luz": "apto4"
+   }
+  ],
+  "miradores": [
+   {
+    "id": "m1",
+    "u0": 10.0,
+    "u1": 13.35,
+    "y0": 3.45,
+    "y1": 6.1,
+    "vuelo": 0.8,
+    "columnas": 4,
+    "filas": 3,
+    "zocaloMadera": 0.5,
+    "luz": "apto3"
+   },
+   {
+    "id": "m2",
+    "u0": 14.0,
+    "u1": 17.35,
+    "y0": 3.45,
+    "y1": 6.1,
+    "vuelo": 0.8,
+    "columnas": 4,
+    "filas": 3,
+    "zocaloMadera": 0.5,
+    "luz": "apto4"
+   }
+  ],
+  "miradoresFuente": "exteriores-22 (frente: 4 columnas × 3 filas de cristal sobre un zócalo de tablero), hab1-10 y hab1-11 (losa gris debajo, tejadillo de chapa). Vuelo 0,8 m: medido por el escorzo en hab1-10 y hab1-11, ±0,15 m",
+  "losaMirador": {
+   "alto": 0.3,
+   "vuelo": 0.95
+  },
+  "balconcillo": {
+   "ancho": 1.3,
+   "alto": 0.95,
+   "vuelo": 0.3,
+   "fuente": "exteriores-22: antepecho de hierro de barrotes sobre losa"
+  },
+  "buhardillas": [
+   {
+    "id": "b1",
+    "u0": 10.2,
+    "u1": 12.0,
+    "luz": "apto5"
+   },
+   {
+    "id": "b2",
+    "u0": 15.37,
+    "u1": 17.17,
+    "luz": "apto6"
+   }
+  ],
+  "buhardilla": {
+   "frente": -1.97,
+   "ventana": [
+    0.25,
+    7.95,
+    8.7
+   ],
+   "alero": 8.95,
+   "cumbre": 9.6,
+   "fuente": "Catastro (ancho y frente: los salientes de la 3.ª planta) y hab1-10 por la cámara ajustada (ventana 7,95–8,7; alero 8,95; cumbre 9,6). Frente de revoco con la ventana de dos hojas; costados blancos (hab1-10, exteriores-22)"
+  },
+  "ventanasTejado": [
+   {
+    "u": 8.67,
+    "s0": 1.1,
+    "s1": 2.25,
+    "ancho": 0.8
+   },
+   {
+    "u": 18.68,
+    "s0": 1.1,
+    "s1": 2.25,
+    "ancho": 0.8
+   }
+  ],
+  "ventanasTejadoFuente": "exteriores-22 y hab1-10 (dos ventanas de tejado bajas, bajo las placas de los extremos). s = distancia por el faldón desde el borde de la teja",
+  "placas": [
+   {
+    "u0": 7.8,
+    "u1": 9.9
+   },
+   {
+    "u0": 12.6,
+    "u1": 14.75
+   },
+   {
+    "u0": 17.85,
+    "u1": 19.95
+   }
+  ],
+  "placasFaldon": [
+   3.1,
+   5.0
+  ],
+  "placasFuente": "exteriores-22: tres pares de captadores (seis paneles) en lo alto del faldón sur; hab1-10 enseña el del este. s = 3,1–5,0 m por el faldón (escorzo, ±0,3 m)"
+ },
+ "fachadaNorte": {
+  "plano": "v = -10.68 (cara), huecos en u",
+  "fuente": "lámina de recepcion-01 (EuroWeb, solo para medir) y portada-recepcion (MrPlan): simétrica respecto a u = 13,665 salvo el mirador y la puerta, que van al este del centro del paño",
+  "huecos": [
+   {
+    "id": "n-pb-v1",
+    "tipo": "ventana",
+    "u0": 7.43,
+    "u1": 8.53,
+    "y0": 1.15,
+    "y1": 2.3,
+    "hojas": 2,
+    "recercado": true,
+    "luz": "apto1"
+   },
+   {
+    "id": "n-pb-v2",
+    "tipo": "ventana",
+    "u0": 9.95,
+    "u1": 10.45,
+    "y0": 1.2,
+    "y1": 2.3,
+    "hojas": 1,
+    "recercado": true,
+    "luz": "apto1"
+   },
+   {
+    "id": "n-pb-v3",
+    "tipo": "ventana",
+    "u0": 16.85,
+    "u1": 17.35,
+    "y0": 1.2,
+    "y1": 2.3,
+    "hojas": 1,
+    "recercado": true,
+    "luz": "apto2"
+   },
+   {
+    "id": "n-pb-v4",
+    "tipo": "ventana",
+    "u0": 18.8,
+    "u1": 19.9,
+    "y0": 1.15,
+    "y1": 2.3,
+    "hojas": 2,
+    "recercado": true,
+    "luz": "apto2",
+    "deducido": true,
+    "razon": "tapada por la recepción en las dos fotos del bloque este; se pone por simetría con su gemela del oeste (sí sale)"
+   },
+   {
+    "id": "n-p1-v1",
+    "tipo": "ventana",
+    "u0": 7.43,
+    "u1": 8.53,
+    "y0": 4.5,
+    "y1": 5.6,
+    "hojas": 2,
+    "luz": "apto3"
+   },
+   {
+    "id": "n-p1-v2",
+    "tipo": "ventana",
+    "u0": 9.95,
+    "u1": 10.45,
+    "y0": 4.5,
+    "y1": 5.6,
+    "hojas": 1,
+    "luz": "apto3"
+   },
+   {
+    "id": "n-p1-v3",
+    "tipo": "ventana",
+    "u0": 16.85,
+    "u1": 17.35,
+    "y0": 4.5,
+    "y1": 5.6,
+    "hojas": 1,
+    "luz": "apto4"
+   },
+   {
+    "id": "n-p1-v4",
+    "tipo": "ventana",
+    "u0": 18.8,
+    "u1": 19.9,
+    "y0": 4.5,
+    "y1": 5.6,
+    "hojas": 2,
+    "luz": "apto4"
+   }
+  ],
+  "panel": {
+   "puerta": {
+    "u0": 14.15,
+    "u1": 16.15,
+    "y0": 0,
+    "y1": 2.7,
+    "fuente": "puerta de madera de dos hojas con su fijo, metida en el paño (recepcion-01, portada)"
+   },
+   "mirador": {
+    "u0": 13.15,
+    "u1": 16.05,
+    "y0": 3.4,
+    "y1": 6.0,
+    "vuelo": 0.3,
+    "columnas": 4,
+    "filas": 3,
+    "zocaloMadera": 0.45,
+    "luz": "escalera"
+   },
+   "aplique": {
+    "u": 13.85,
+    "y": 2.25
+   },
+   "fuente": "lámina norte de recepcion-01 corregida al plano del paño (0,5 m por delante del muro)"
+  },
+  "ventanasTejado": [
+   {
+    "u": 10.9,
+    "s0": 1.3,
+    "s1": 2.3,
+    "ancho": 0.7
+   },
+   {
+    "u": 15.2,
+    "s0": 1.3,
+    "s1": 2.3,
+    "ancho": 0.7
+   },
+   {
+    "u": 17.7,
+    "s0": 1.3,
+    "s1": 2.3,
+    "ancho": 0.7
+   }
+  ],
+  "ventanasTejadoFuente": "recepcion-01: tres ventanas de tejado en el faldón norte; posición en escorzo, ±0,5 m"
+ },
+ "hastiales": {
+  "este": {
+   "ventanas": [
+    {
+     "id": "he-1",
+     "v0": -8.24,
+     "v1": -7.54,
+     "y0": 7.5,
+     "y1": 8.3,
+     "luz": "apto6"
+    },
+    {
+     "id": "he-2",
+     "v0": -4.84,
+     "v1": -4.14,
+     "y0": 7.5,
+     "y1": 8.3,
+     "luz": "apto6"
+    }
+   ],
+   "fuente": "lámina del hastial este en hab1-10 y exteriores-24 (de frente): dos ventanas del bajo cubierta, simétricas a ±1,7 m del eje"
+  },
+  "oeste": {
+   "ventanas": [
+    {
+     "id": "ho-1",
+     "v0": -8.24,
+     "v1": -7.54,
+     "y0": 7.5,
+     "y1": 8.3,
+     "luz": "apto5"
+    },
+    {
+     "id": "ho-2",
+     "v0": -4.84,
+     "v1": -4.14,
+     "y0": 7.5,
+     "y1": 8.3,
+     "luz": "apto5"
+    }
+   ],
+   "deducido": true,
+   "razon": "no hay foto de frente del hastial oeste de ningún bloque; exteriores-30 lo enseña de lejos con dos ventanas pequeñas: se copian las del este"
+  },
+  "panosBajos": {
+   "deducido": true,
+   "razon": "los tramos del hastial a los lados de cada ala (2,26 m al sur y 2,24 m al norte) solo salen en escorzo y sin huecos (hab1-10): paño ciego"
+  }
+ },
+ "alas": {
+  "este": {
+   "sur": [
+    {
+     "id": "ae-s-p1",
+     "tipo": "ventana",
+     "a0": 21.1,
+     "a1": 22.4,
+     "y0": 4.3,
+     "y1": 5.4,
+     "hojas": 2,
+     "luz": "apto4"
+    },
+    {
+     "id": "ae-s-pb",
+     "tipo": "ventana",
+     "a0": 21.1,
+     "a1": 22.4,
+     "y0": 1.15,
+     "y1": 2.3,
+     "hojas": 2,
+     "recercado": true,
+     "luz": "apto2"
+    }
+   ],
+   "este": [
+    {
+     "id": "ae-e-p1",
+     "tipo": "ventana",
+     "a0": -7.6,
+     "a1": -7.15,
+     "y0": 4.6,
+     "y1": 5.65,
+     "hojas": 1,
+     "luz": "apto4"
+    }
+   ],
+   "norte": [],
+   "fuente": "láminas del ala este en hab1-10 (ref/raw/casa-l-alaS.jpg, casa-l-alaE.jpg) y exteriores-24. La ventana baja del sur la tapa medio un árbol: se pone igual que la de arriba (lo que se ve cuadra). Cara norte del ala: sin foto, ciega (deducido)."
+  },
+  "oeste": {
+   "espejo": true,
+   "deducido": true,
+   "razon": "el ala oeste es la simétrica del ala este respecto a u = 13,675: exteriores-32 (bloque oeste) enseña su cara sur con las dos ventanas donde caen por simetría; su cara oeste y la norte, sin foto"
+  }
+ },
+ "chimeneas": [
+  {
+   "u": 18.4,
+   "v": -7.2,
+   "lado": 0.65,
+   "tope": 11.4
+  },
+  {
+   "u": 9.9,
+   "v": -7.2,
+   "lado": 0.65,
+   "tope": 11.4
+  }
+ ],
+ "chimeneasFuente": "recepcion-01 y portada-recepcion: dos chimeneas de piedra gris con caperuza en el faldón norte, cerca de la cumbrera (u ±0,5 m; alto por escorzo, ±0,4 m)",
+ "antena": {
+  "u": 14.0,
+  "v": -6.19,
+  "alto": 11.2,
+  "parabolica": {
+   "u": 14.6,
+   "v": -5.6,
+   "y": 10.25,
+   "diametro": 0.8
+  },
+  "fuente": "exteriores-22 y hab1-10 (antena y parabólica sobre la cumbrera, hacia el centro)"
+ },
+ "bajantes": [
+  {
+   "u": 6.85,
+   "v": -1.62
+  },
+  {
+   "u": 20.5,
+   "v": -1.62
+  },
+  {
+   "u": 6.85,
+   "v": -10.76
+  },
+  {
+   "u": 20.5,
+   "v": -10.76
+  },
+  {
+   "u": 20.72,
+   "v": -3.88
+  },
+  {
+   "u": 6.63,
+   "v": -3.88
+  }
+ ],
+ "bajantesFuente": "exteriores-22, hab1-10 y recepcion-01: bajantes en las esquinas del núcleo y en los rincones de las alas",
+ "terraza": {
+  "rect": {
+   "u0": 6.4,
+   "u1": 20.95,
+   "v0": -1.7,
+   "v1": 1.25
+  },
+  "esquinaEste": {
+   "u0": 20.63,
+   "u1": 21.8,
+   "v0": -3.96,
+   "v1": -1.7
+  },
+  "fuente": "hab1-10 y hab1-11: baldosa roja en toda la fachada sur, unos 3 m de fondo, que dobla la esquina SE hasta el ala (fondo ±0,4 m)",
+  "baldosa": 0.33
+ },
+ "mobiliario": {
+  "sombrillasTerraza": [
+   {
+    "u": 9.6,
+    "v": 0.2
+   },
+   {
+    "u": 19.6,
+    "v": 0.5
+   }
+  ],
+  "mesasTerraza": [
+   {
+    "u": 9.4,
+    "v": -0.4
+   },
+   {
+    "u": 18.9,
+    "v": -0.6
+   }
+  ],
+  "fuente": "hab1-10: la sombrilla del este va al pie de la esquina SE (su palo cae en u 20, v 0,5 por la cámara ajustada); la del oeste, en u 9,6 (la tapa una mesa). Las mesas y la terraza del bloque oeste, por gemelo (deducido)",
+  "deducido": true
+ },
+ "recepcion": {
+  "bloque": "este",
+  "poligono": [
+   [
+    18.08,
+    -13.22
+   ],
+   [
+    11.48,
+    -13.26
+   ],
+   [
+    11.5,
+    -18.46
+   ],
+   [
+    9.75,
+    -18.45
+   ],
+   [
+    9.76,
+    -21.11
+   ],
+   [
+    12.97,
+    -22.96
+   ],
+   [
+    17.66,
+    -22.94
+   ],
+   [
+    17.65,
+    -18.7
+   ],
+   [
+    20.1,
+    -18.68
+   ],
+   [
+    20.08,
+    -13.23
+   ]
+  ],
+  "cubiertas": [
+   {
+    "u0": 11.48,
+    "u1": 20.1,
+    "v0": -18.69,
+    "v1": -13.22
+   },
+   {
+    "u0": 9.75,
+    "u1": 17.66,
+    "v0": -22.96,
+    "v1": -18.45
+   }
+  ],
+  "alto": 3.0,
+  "zocalo": 0.4,
+  "vuelo": 0.6,
+  "pendiente": 0.27,
+  "fuente": "Catastro part1 (78,1 m², 1 planta) y la ortofoto (cubierta gris con su sombra al oeste). Fotos: portada-recepcion (noche), recepcion-01, -02, exteriores-24: caja de cristal de suelo a techo con montantes de madera, zócalo de piedra, cubierta de chapa gris a cuatro aguas con focos en el alero. Cuadra con el Catastro.",
+  "deducido": true,
+  "razon": "la planta en L no sale entera en ninguna foto: dos cubiertas a cuatro aguas (una por brazo de la L) y cristal en todo el perímetro son la mínima invención. El rótulo «Cueto Mazuga» del cristal NO se dibuja (decisión 2: nada distingue un bloque)."
+ },
+ "parcelas": {
+  "patioEste": [
+   [
+    0.8,
+    9.3
+   ],
+   [
+    -3.47,
+    -15.68
+   ],
+   [
+    27.94,
+    -15.88
+   ],
+   [
+    27.41,
+    -5.5
+   ],
+   [
+    27.43,
+    -4.11
+   ],
+   [
+    27.2,
+    0.6
+   ]
+  ],
+  "patioOeste": [
+   [
+    -3.47,
+    -15.68
+   ],
+   [
+    -25.78,
+    -15.37
+   ],
+   [
+    -25.6,
+    -3.0
+   ],
+   [
+    -11.0,
+    -9.6
+   ],
+   [
+    -6.4,
+    -12.4
+   ]
+  ],
+  "patioCorte": {
+   "este": -11.3,
+   "oeste": -0.4
+  },
+  "fuente": "Catastro (parcelas) y ortofoto: el patio solado ocupa la parte norte de cada parcela, entre la calle y la fachada norte; se recorta por la línea de la fachada norte (v < patioCorte; las dos v en el marco L del bloque ESTE) y por la parcela",
+  "deducido": true,
+  "razon": "el borde sur del solado junto a los hastiales no se ve: se corta en la línea de la fachada norte"
+ },
+ "patio": {
+  "franjas": {
+   "ancho": 0.25,
+   "paso": 6.0,
+   "angulos": [
+    35,
+    -35
+   ]
+  },
+  "fuente": "recepcion-01 y portada-recepcion: losa gris con franjas claras en diagonal y triángulos de canto rodado. Ángulo y paso de las franjas medidos a ojo (±10°, ±1 m)",
+  "deducido": true
+ },
+ "muros": {
+  "linde": {
+   "de": [
+    -3.47,
+    -15.68
+   ],
+   "a": [
+    0.81,
+    9.37
+   ],
+   "alto": 1.1,
+   "grueso": 0.45,
+   "barandilla": 0.85,
+   "fuente": "recepcion-01 (muro de piedra con barandilla a la derecha del patio), hab1-11 (muro bajo de piedra clara al oeste de la terraza) y el Catastro (linde entre las dos parcelas)",
+   "deducido": true,
+   "razon": "el trazado entero del muro no se ve: se sigue la linde del Catastro"
+  },
+  "porton": {
+   "xz": [
+    -2.7,
+    -16.2
+   ],
+   "dir": [
+    1,
+    0
+   ],
+   "ancho": 1.9,
+   "alto": 2.05,
+   "pilar": 0.55,
+   "altoPilar": 2.55,
+   "tejadillo": 3.4,
+   "fuente": "ortofoto (ref/raw/catastro/orto.jpg): tejadillo de teja naranja en el lindero de la calle, en el arranque del muro entre las dos parcelas, con la sombra de los pilares al sur (lo mismo que vio Mundo en (−3,5; −17,5)); recepcion-01: portón de madera entre pilares de piedra con tejadillo",
+   "deducido": true,
+   "razon": "el ancho de las hojas y la altura no se miden en ninguna foto de frente: puerta de paso de 1,9 m (lo de recepcion-01 a ojo)",
+   "z": -16.2,
+   "zNota": "solo para quien lo lea a la antigua (z sobre la linde); el sitio bueno es xz"
+  }
+ },
+ "piscina": {
+  "agua": [
+   [
+    -3.2,
+    26.1
+   ],
+   [
+    0.3,
+    25.3
+   ],
+   [
+    5.3,
+    25.9
+   ],
+   [
+    6.8,
+    28.1
+   ],
+   [
+    6.3,
+    31.1
+   ],
+   [
+    3.8,
+    32.5
+   ],
+   [
+    2.6,
+    31.2
+   ],
+   [
+    0.3,
+    32.3
+   ],
+   [
+    -2.2,
+    31.6
+   ],
+   [
+    -3.7,
+    29.1
+   ]
+  ],
+  "solarium": [
+   [
+    -6.0,
+    18.8
+   ],
+   [
+    7.6,
+    18.8
+   ],
+   [
+    8.4,
+    25.0
+   ],
+   [
+    8.6,
+    30.0
+   ],
+   [
+    7.6,
+    33.6
+   ],
+   [
+    3.6,
+    34.4
+   ],
+   [
+    -1.0,
+    34.2
+   ],
+   [
+    -4.6,
+    33.2
+   ],
+   [
+    -5.8,
+    29.0
+   ],
+   [
+    -6.2,
+    24.0
+   ]
+  ],
+  "nivel": {
+   "lamina": -0.12,
+   "fondo": -1.5
+  },
+  "fuente": "ortofoto PNOA (0,1 m/px; el sur, bajo la sombra de los árboles, ±0,5 m) y piscina-01…09 / hab1-16…19 (forma libre en riñón, solárium de losa irregular gris clara, tumbonas azules, sombrillas blancas, setos altos)",
+  "deducido": true,
+  "razon": "contorno trazado a mano sobre la ortofoto; la profundidad (1,5 m) y la cota (la del solar) son supuestas. DATOS dice que está «algo más baja» que los bloques: si Mundo da `alturaEn`, la piscina y el jardín siguen su terreno",
+  "tumbonas": [
+   [
+    -3.6,
+    20.6,
+    0
+   ],
+   [
+    -2.2,
+    20.6,
+    0
+   ],
+   [
+    -0.8,
+    20.6,
+    0
+   ],
+   [
+    1.6,
+    20.5,
+    0
+   ],
+   [
+    3.0,
+    20.5,
+    0
+   ],
+   [
+    4.4,
+    20.6,
+    0
+   ]
+  ],
+  "sombrillas": [
+   [
+    -1.5,
+    22.6
+   ],
+   [
+    3.7,
+    22.4
+   ],
+   [
+    6.8,
+    23.8
+   ]
+  ],
+  "xz": [
+   [
+    -6.0,
+    18.8
+   ],
+   [
+    7.6,
+    18.8
+   ],
+   [
+    8.4,
+    25.0
+   ],
+   [
+    8.6,
+    30.0
+   ],
+   [
+    7.6,
+    33.6
+   ],
+   [
+    3.6,
+    34.4
+   ],
+   [
+    -1.0,
+    34.2
+   ],
+   [
+    -4.6,
+    33.2
+   ],
+   [
+    -5.8,
+    29.0
+   ],
+   [
+    -6.2,
+    24.0
+   ]
+  ],
+  "xzNota": "para Mundo: contorno a allanar (el solárium entero); sin «cota»: la mediana del MDT. La lámina, el solárium, el borde, las tumbonas y las sombrillas van a una sola cota (la mediana de alturaEn en el agua)"
+ },
+ "jardin": {
+  "cesped": [
+   [
+    [
+     -3.0,
+     -0.5
+    ],
+    [
+     27.0,
+     3.0
+    ],
+    [
+     26.6,
+     12.4
+    ],
+    [
+     0.9,
+     10.6
+    ]
+   ],
+   [
+    [
+     -25.6,
+     -3.0
+    ],
+    [
+     -3.2,
+     -0.3
+    ],
+    [
+     -1.8,
+     9.0
+    ],
+    [
+     -8.48,
+     12.42
+    ],
+    [
+     -10.25,
+     19.21
+    ],
+    [
+     -22.58,
+     15.9
+    ],
+    [
+     -23.3,
+     27.5
+    ],
+    [
+     -25.2,
+     27.4
+    ]
+   ],
+   [
+    [
+     23.2,
+     12.3
+    ],
+    [
+     22.6,
+     21.4
+    ],
+    [
+     17.5,
+     19.5
+    ],
+    [
+     11.9,
+     28.2
+    ],
+    [
+     4.9,
+     37.0
+    ],
+    [
+     -10.7,
+     34.6
+    ],
+    [
+     -24.0,
+     31.5
+    ],
+    [
+     -23.5,
+     27.6
+    ],
+    [
+     -22.6,
+     15.9
+    ],
+    [
+     -10.25,
+     19.21
+    ],
+    [
+     -8.48,
+     12.42
+    ],
+    [
+     0.9,
+     10.6
+    ]
+   ]
+  ],
+  "cespedFuente": "Catastro (parcelas) y ortofoto (verde). El solárium, las terrazas y los bloques van encima",
+  "setos": [
+   {
+    "de": [
+     -6.2,
+     18.4
+    ],
+    "a": [
+     -6.4,
+     33.0
+    ],
+    "alto": 2.2,
+    "ancho": 0.9
+   },
+   {
+    "de": [
+     -4.6,
+     34.4
+    ],
+    "a": [
+     7.8,
+     34.4
+    ],
+    "alto": 2.2,
+    "ancho": 0.9
+   },
+   {
+    "de": [
+     9.0,
+     22.0
+    ],
+    "a": [
+     9.0,
+     33.0
+    ],
+    "alto": 1.9,
+    "ancho": 0.9
+   },
+   {
+    "de": [
+     4.5,
+     7.6
+    ],
+    "a": [
+     7.7,
+     8.9
+    ],
+    "alto": 0.8,
+    "ancho": 0.7
+   },
+   {
+    "de": [
+     7.7,
+     8.9
+    ],
+    "a": [
+     14.6,
+     11.6
+    ],
+    "alto": 0.8,
+    "ancho": 0.7
+   },
+   {
+    "de": [
+     14.6,
+     11.6
+    ],
+    "a": [
+     19.3,
+     13.2
+    ],
+    "alto": 0.8,
+    "ancho": 0.7
+   },
+   {
+    "de": [
+     19.3,
+     13.2
+    ],
+    "a": [
+     22.4,
+     13.9
+    ],
+    "alto": 0.8,
+    "ancho": 0.7
+   }
+  ],
+  "setosFuente": "piscina-01…09 (setos altos alrededor de la piscina) y hab1-10: el seto bajo en curva al pie del jardín, situado con la cámara ajustada (rayos de la foto cortados a 0,6 m sobre la terraza, porque el césped sube hacia el fotógrafo; ±1 m). Al oeste de x = 7,7 no sale en la foto: se alarga 3 m (deducido)",
+  "arboles": [
+   {
+    "x": -6.2,
+    "z": 14.6,
+    "alto": 8.5,
+    "copa": 3.8,
+    "tipo": "frondoso",
+    "color": "#4e6a33"
+   },
+   {
+    "x": 6.3,
+    "z": 15.1,
+    "alto": 7.0,
+    "copa": 3.2,
+    "tipo": "frondoso",
+    "color": "#56713a"
+   },
+   {
+    "x": 10.3,
+    "z": 22.1,
+    "alto": 5.5,
+    "copa": 2.6,
+    "tipo": "frutal",
+    "color": "#61803d"
+   },
+   {
+    "x": -15.7,
+    "z": 29.1,
+    "alto": 9.0,
+    "copa": 4.5,
+    "tipo": "frondoso",
+    "color": "#48632f"
+   },
+   {
+    "x": -11.7,
+    "z": 19.1,
+    "alto": 5.0,
+    "copa": 2.4,
+    "tipo": "arce",
+    "color": "#8a2f2a"
+   },
+   {
+    "x": -18.5,
+    "z": 22.0,
+    "alto": 4.5,
+    "copa": 2.2,
+    "tipo": "frutal",
+    "color": "#6b8a43"
+   },
+   {
+    "x": 16.5,
+    "z": 9.0,
+    "alto": 3.6,
+    "copa": 1.6,
+    "tipo": "magnolio",
+    "color": "#5d7a34"
+   },
+   {
+    "x": 24.9,
+    "z": 6.8,
+    "alto": 3.0,
+    "copa": 1.3,
+    "tipo": "camelia",
+    "color": "#3f5f2e"
+   },
+   {
+    "x": -14.0,
+    "z": 12.0,
+    "alto": 4.0,
+    "copa": 2.0,
+    "tipo": "arce",
+    "color": "#93372c"
+   }
+  ],
+  "arbolesFuente": "copas en la ortofoto (posición ±1 m) y especies de las fotos del jardín (exteriores-01…21: arces japoneses, camelias, magnolio, frutales). Altura y copa por la sombra y el tamaño en la ortofoto, aproximadas",
+  "deducido": true
+ },
+ "noche": {
+  "fuente": "portada-recepcion (de noche): la recepción encendida por dentro, focos en su alero, el aplique junto a la puerta norte y algunas ventanas. Solo se encienden huecos reales (los de esta lista de huecos)",
+  "luces": "todas las de los huecos con «luz»; el reparto por apartamento es el del esquema de dentro (inventado), solo para variar cuáles se encienden"
+ },
+ "porton": {
+  "xz": [
+   -2.7,
+   -16.2
+  ],
+  "nota": "para Mundo (MUNDO.md, «Para Casa»): centro del portón de la calle, en la huella. Detalle en muros.porton"
+ }
+}

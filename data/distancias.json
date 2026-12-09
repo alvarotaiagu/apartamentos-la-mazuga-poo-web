@@ -1,0 +1,222 @@
+{
+ "desde": {
+  "nombre": "Apartamentos La Mazuga (Poo de Llanes)",
+  "lat": 43.4258,
+  "lon": -4.7819273,
+  "fuente": "data/conjunto-huella.json (Catastro)"
+ },
+ "fecha": "2026-12-10",
+ "fuente": "Rutas en coche de OSRM (router.project-osrm.org) y a pie por el grafo peatonal, con datos de OpenStreetMap (ODbL). Los minutos en coche son los de OSRM: decir «unos».",
+ "sitios": [
+  {
+   "nombre": "Playa de Poo",
+   "km": 0.438,
+   "minutos": 6,
+   "modo": "a pie",
+   "lat": 43.428202,
+   "lon": -4.785011,
+   "id": "poo-a-pie",
+   "nota": "del portón a la arena: 438 m por calles y sendas de OSM (OSRM a pie: 430 m); por el viejo camino de tierra y escaleras, 526 m. Minutos a 80 m/min (scripts/terreno.py)",
+   "osm": {
+    "id": "way/303092437",
+    "name": "Playa de Poo",
+    "name:es": null
+   }
+  },
+  {
+   "nombre": "Playa de Poo",
+   "km": 0.4,
+   "minutos": 1,
+   "modo": "coche",
+   "lat": 43.428202,
+   "lon": -4.785011,
+   "id": "poo",
+   "nota": "la concha de Poo (natural=beach)",
+   "osm": {
+    "id": "way/303092437",
+    "name": "Playa de Poo",
+    "name:es": null
+   }
+  },
+  {
+   "nombre": "Playa de Celorio (Palombina)",
+   "km": 4.0,
+   "minutos": 8,
+   "modo": "coche",
+   "lat": 43.432952,
+   "lon": -4.809407,
+   "id": "celorio",
+   "nota": "en OSM «Playa de Palombina», la de Celorio; pegada, «Playa de las Cámaras» (way/1536930659)",
+   "osm": {
+    "id": "way/1536930660",
+    "name": "Playa de Palombina",
+    "name:es": null
+   }
+  },
+  {
+   "nombre": "Llanes (centro)",
+   "km": 3.3,
+   "minutos": 7,
+   "modo": "coche",
+   "lat": 43.421121,
+   "lon": -4.753083,
+   "id": "llanes",
+   "nota": "el centro de la villa (place=town)",
+   "osm": {
+    "id": "node/30157832",
+    "name": "Llanes",
+    "name:es": "Llanes"
+   }
+  },
+  {
+   "nombre": "Llanes (puerto)",
+   "km": 4.2,
+   "minutos": 7,
+   "modo": "coche",
+   "lat": 43.420158,
+   "lon": -4.753583,
+   "id": "llanes-puerto",
+   "nota": "la calle El Muelle, en el puerto (OSM no tiene el puerto como área con nombre)",
+   "osm": {
+    "id": "way/28818849",
+    "name": "El Muelle",
+    "name:es": null
+   }
+  },
+  {
+   "nombre": "Playa del Sablón",
+   "km": 3.1,
+   "minutos": 7,
+   "modo": "coche",
+   "lat": 43.422721,
+   "lon": -4.75263,
+   "id": "sablon",
+   "nota": "en Llanes",
+   "osm": {
+    "id": "way/42203106",
+    "name": "Playa del Sablón",
+    "name:es": null
+   }
+  },
+  {
+   "nombre": "Bufones de Pría",
+   "km": 21.5,
+   "minutos": 27,
+   "modo": "coche",
+   "lat": 43.45871,
+   "lon": -4.979856,
+   "id": "pria",
+   "nota": "natural=blowhole; los aparcamientos están a unos 500–900 m a pie",
+   "osm": {
+    "id": "node/13041281010",
+    "name": "Bufones de Pría",
+    "name:es": null
+   }
+  },
+  {
+   "nombre": "Playa de Gulpiyuri",
+   "km": 9.9,
+   "minutos": 11,
+   "modo": "coche",
+   "lat": 43.44757,
+   "lon": -4.885975,
+   "id": "gulpiyuri",
+   "nota": "se llega a pie desde la carretera (unos 10 min)",
+   "osm": {
+    "id": "way/520663412",
+    "name": "Playa de Gulpiyuri",
+    "name:es": null
+   }
+  },
+  {
+   "nombre": "Ribadesella",
+   "km": 27.0,
+   "minutos": 24,
+   "modo": "coche",
+   "lat": 43.461796,
+   "lon": -5.058858,
+   "id": "ribadesella",
+   "nota": "OSM «Ribadesella / Ribeseya»",
+   "osm": {
+    "id": "node/29847633",
+    "name": "Ribadesella / Ribeseya",
+    "name:es": "Ribadesella"
+   }
+  },
+  {
+   "nombre": "Cangas de Onís",
+   "km": 46.1,
+   "minutos": 41,
+   "modo": "coche",
+   "lat": 43.351257,
+   "lon": -5.128545,
+   "id": "cangas",
+   "nota": "OSM «Cangas de Onís / Cangues d'Onís»",
+   "osm": {
+    "id": "node/496068719",
+    "name": "Cangas de Onís / Cangues d'Onís",
+    "name:es": "Cangas de Onís"
+   }
+  },
+  {
+   "nombre": "Covadonga",
+   "km": 43.2,
+   "minutos": 51,
+   "modo": "coche",
+   "lat": 43.307985,
+   "lon": -5.0518,
+   "id": "covadonga",
+   "nota": "OSM «Cuadonga / Covadonga»",
+   "osm": {
+    "id": "node/35833800",
+    "name": "Cuadonga / Covadonga",
+    "name:es": "Covadonga"
+   }
+  },
+  {
+   "nombre": "Lagos de Covadonga",
+   "km": 55.0,
+   "minutos": 69,
+   "modo": "coche",
+   "lat": 43.269921,
+   "lon": -4.986148,
+   "id": "lagos",
+   "nota": "place=locality junto al lago Enol. En temporada alta el acceso en coche se restringe (autobús desde Cangas): confirmar fechas antes de publicarlo",
+   "osm": {
+    "id": "node/2124894479",
+    "name": "Lagos de Covadonga",
+    "name:es": null
+   }
+  },
+  {
+   "nombre": "Aeropuerto de Asturias",
+   "km": 123.7,
+   "minutos": 90,
+   "modo": "coche",
+   "lat": 43.561599,
+   "lon": -6.033074,
+   "id": "ovd",
+   "nota": "OVD",
+   "osm": {
+    "id": "way/35951935",
+    "name": "Aeropuerto de Asturias",
+    "name:es": "Aeropuerto de Asturias"
+   }
+  },
+  {
+   "nombre": "Aeropuerto de Santander",
+   "km": 92.4,
+   "minutos": 70,
+   "modo": "coche",
+   "lat": 43.426937,
+   "lon": -3.820498,
+   "id": "sdr",
+   "nota": "SDR; OSM «Aeropuerto de Santander-Seve Ballesteros»",
+   "osm": {
+    "id": "way/167056577",
+    "name": "Aeropuerto de Santander-Seve Ballesteros",
+    "name:es": "Aeropuerto de Santander (Seve Ballesteros-Cantabria)"
+   }
+  }
+ ]
+}

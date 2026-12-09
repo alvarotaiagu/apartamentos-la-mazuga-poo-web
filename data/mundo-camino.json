@@ -1,0 +1,39 @@
+{
+ "nota": "El camino a pie del conjunto a la playa de Poo (agente Mundo, scripts/terreno.py). Metros por el grafo peatonal de OSM (Dijkstra); minutos = ceil(m / 80), mínimo 2.",
+ "desde": "el portón del conjunto",
+ "hasta": "la arena de la playa de Poo (OSM way 303092437)",
+ "metros_viejo_camino": 526,
+ "metros_mas_corto": 438,
+ "metros_osrm_a_pie": 430,
+ "minutos": 6,
+ "vias": [
+  {
+   "highway": "steps",
+   "osm": "way/41270012"
+  },
+  {
+   "highway": "path",
+   "osm": "way/41270011"
+  },
+  {
+   "highway": "residential",
+   "osm": "way/1350846430"
+  },
+  {
+   "highway": "residential",
+   "osm": "way/41249529"
+  },
+  {
+   "highway": "residential",
+   "osm": "way/41831454"
+  },
+  {
+   "highway": "residential",
+   "osm": "way/41513373"
+  }
+ ],
+ "metros_a_la_arena_de_la_ria": 416,
+ "nota_ria": "el polígono de la playa en OSM sigue por la ría como un brazo de arena; hasta su punto más cercano hay menos, pero «la playa» es la concha que da al mar",
+ "fuente": "© colaboradores de OpenStreetMap (ODbL); OSRM a pie (routing.openstreetmap.de)",
+ "fecha": "2026-12-10"
+}

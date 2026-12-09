@@ -1,0 +1,12 @@
+{
+ "foto": "ref/origen/mrplan/hab1-10.jpg",
+ "pos": [21.5, 6.0, 26.0],
+ "mira": [14.0, 4.0, 1.0],
+ "fov": 50.0,
+ "aspecto": 1.33333,
+ "ancho": 1600,
+ "alto": 1200,
+ "alabeo_grados": 0,
+ "provisional": true,
+ "nota": "PROVISIONAL del agente Mundo, a ojo, hasta que Casa entregue data/casa-foto.json. Marco de data/conjunto-huella.json (x este, y arriba desde la cota del conjunto = meta.casa.cota de img/terreno/terreno.json, z sur). fov = campo VERTICAL en grados. La foto mira la esquina sureste del bloque ESTE (fachada de los miradores a la izquierda, la cara este y el pabellón acristalado a la derecha) desde el jardín, que sube hacia el sur: cámara al SSE, unos 25 m, a la altura de la segunda planta. Sin medir."
+}

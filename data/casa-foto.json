@@ -1,0 +1,28 @@
+{
+ "foto": "ref/origen/mrplan/hab1-10.jpg",
+ "pos": [
+  22.616,
+  5.399,
+  23.323
+ ],
+ "mira": [
+  16.651,
+  3.472,
+  4.331
+ ],
+ "fov": 46.147,
+ "aspecto": 1.33333,
+ "ancho": 1600,
+ "alto": 1200,
+ "alabeo_grados": -1.76,
+ "marco": "el de data/conjunto-huella.json: metros desde su origen, x este, y arriba, z sur; y = 0 = suelo de la terraza sur del bloque este al pie de su esquina SE (= y = 0 del grupo de crearCasa, la cota del conjunto; ver CASA.md «Cotas»)",
+ "fov_es": "vertical, en grados (THREE.PerspectiveCamera.fov); punto principal en el centro de la foto",
+ "rumbo_grados": 342.56,
+ "cabeceo_grados": -5.53,
+ "focal_px": 1408.5,
+ "altura_sobre_terraza_m": 5.4,
+ "bloque": "este (el de la recepción, que asoma a la derecha)",
+ "como": "ajuste por mínimos cuadrados de posición, giro y focal (scripts/casa-camara.py) con 9 esquinas medidas en la foto (esquinas SE y SO del núcleo y SE y NE del ala este, en suelo, zócalo y alero) sobre la huella del Catastro, más las tres fugas (scripts/casa-fugas.py) como dato blando. Error medio 7.36 px, máximo 14.25 px (en 1600 × 1200). Alturas que salen del mismo ajuste: zócalo 3.239 m, alero del núcleo 7.164 m, alero del ala 6.08 m.",
+ "aviso": "La cámara está a 5.4 m sobre la terraza (el fotógrafo, en lo alto del jardín en pendiente). En la parada 2 no vale la regla «nunca bajo el suelo»: si el terreno de Mundo queda por encima de la cámara, se ve el suelo por dentro; si queda muy por debajo, no pasa nada. alabeo: camara.rotateZ(alabeo en radianes) después de lookAt.",
+ "medido": "2026-12-09"
+}
