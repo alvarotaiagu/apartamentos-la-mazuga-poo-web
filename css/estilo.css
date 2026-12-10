@@ -17,6 +17,7 @@
 [hidden] { display: none !important; }
 
 :root {
+  --h1: 1svh;                                /* 1 % del alto: el script de index.html lo pone en px y quieto (barras del iPhone) */
   --noche: #0e1615;
   --noche-2: #1a2523;
   --claro: #f1f4f3;
@@ -161,6 +162,25 @@ p { margin: 0 0 1em; }
 .mundo.con-3d .mundo-lienzo { opacity: 1; }
 .mundo.con-3d .plan-b { opacity: 0; transition: opacity 1.1s ease 1s; }
 .mundo-lienzo.explorando { cursor: grab; touch-action: none; }
+/* póster del 3D: la fachada (640 px; el fichero no se amplía, lo suaviza el desenfoque) mientras la costa se monta.
+   Encima del plan B y del lienzo, debajo del velo; se va con el mismo fundido que el plan B. Sin 3D, no sale. */
+.mundo-poster { display: none; position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+html.con-poster .mundo-poster { display: block; }
+html.sin-3d .mundo-poster, html.sin-3d .mundo-cargando { display: none; }
+.mundo-poster picture, .mundo-poster img { display: block; width: 100%; height: 100%; }
+.mundo-poster img { object-fit: cover; object-position: 50% 45%; filter: blur(3px) saturate(.92) brightness(.8); transform: scale(1.06); }
+.mundo.con-3d .mundo-poster { opacity: 0; transition: opacity 1.1s ease 1s; }
+.mundo-cargando {
+  display: none; position: fixed; z-index: 20; right: var(--margen); bottom: 3.9rem; margin: 0;
+  align-items: center; gap: .55rem; padding: .4rem .75rem; border-radius: 999px;
+  font-size: .78rem; font-weight: 500; color: var(--claro);
+  background: rgb(14 22 21 / .58); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+html.con-poster:not(.con-3d):not(.sin-3d) .mundo-cargando { display: flex; }
+html[data-zona="hoja"] .mundo-cargando, html[data-zona="lado"] .mundo-cargando { opacity: 0; }
+.mundo-cargando-punto { width: .5rem; height: .5rem; border-radius: 50%; background: var(--acento-claro); animation: cargando 1.4s ease-in-out infinite; }
+@keyframes cargando { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .mundo-cargando-punto { animation: none; } }
 /* la foto de la parada 2. La opacidad la lleva el 3D (--foto-3d: solo con la cámara ya en el punto de la foto);
    sin 3D (plan B), la del scroll (--foto). En horizontal llena la pantalla (cover); en vertical va a lo ancho y sus
    bordes de arriba y abajo se funden con el cielo y el jardín. */
@@ -219,8 +239,8 @@ main { position: relative; z-index: 2; overflow-x: clip; }   /* clip, no hidden:
 /* 0 · portada: el nombre arriba, en el cielo; la casa en medio (la pone el mundo); abajo, la entradilla y Reservar */
 .parada--llegada { padding: 0 var(--margen); }
 .llegada-entrada {
-  min-height: 100svh; display: flex; flex-direction: column; justify-content: space-between; gap: 2rem;
-  padding: calc(var(--cab) + clamp(1.2rem, 5svh, 3.5rem)) 0 clamp(2.6rem, 8svh, 5rem);
+  min-height: calc(100 * var(--h1)); display: flex; flex-direction: column; justify-content: space-between; gap: 2rem;
+  padding: calc(var(--cab) + clamp(1.2rem, calc(5 * var(--h1)), 3.5rem)) 0 clamp(2.6rem, calc(8 * var(--h1)), 5rem);
 }
 .hero-lugar { margin: 0 0 .7rem; font-size: .9rem; font-weight: 600; letter-spacing: .02em; color: #e4ebea; text-shadow: 0 1px 12px rgb(10 17 16 / .6); }
 .hero-nombre { margin: 0; line-height: .86; text-shadow: 0 2px 40px rgb(10 17 16 / .45); }
@@ -236,16 +256,16 @@ main { position: relative; z-index: 2; overflow-x: clip; }   /* clip, no hidden:
 /* 1 · de la playa a casa: dos rótulos por el camino, uno a cada lado. El margen de arriba es el vuelo de la portada a
    la toma alta sobre la ría (lo afina Mundo en MUNDO.md si la cámara lo pide) */
 .rotulo { max-width: 31rem; }
-#como-llegar { margin: 80svh auto 0 0; padding: 30svh 0 26svh; }
-.rotulo--camino { margin: 0 0 0 auto; padding: 18svh 0 42svh; }
+#como-llegar { margin: calc(80 * var(--h1)) auto 0 0; padding: calc(30 * var(--h1)) 0 calc(26 * var(--h1)); }
+.rotulo--camino { margin: 0 0 0 auto; padding: calc(18 * var(--h1)) 0 calc(42 * var(--h1)); }
 .rotulo-tit { font-size: clamp(1.6rem, 2.8vw, 2.3rem); font-weight: 700; font-stretch: 88%; line-height: 1.05; letter-spacing: -.015em; margin-bottom: .9rem; }
 .rotulo-dato { display: flex; gap: .6rem; align-items: center; font-weight: 600; font-size: 1.08rem; }
 .rotulo-dato .ico { width: 1.5rem; height: 1.5rem; color: var(--acento-claro); }
 
 /* 1→2 · la llegada · 4 · el entorno: bloques fijados mientras la cámara se mueve */
-.parada--casa { height: 280svh; }
-.parada--entorno { height: 240svh; }
-.pegado { position: sticky; top: 0; height: 100svh; display: flex; align-items: center; padding: 5rem var(--margen) 4rem; }
+.parada--casa { height: calc(280 * var(--h1)); }
+.parada--entorno { height: calc(240 * var(--h1)); }
+.pegado { position: sticky; top: 0; height: calc(100 * var(--h1)); display: flex; align-items: center; padding: 5rem var(--margen) 4rem; }
 .parada--casa .bloque-texto { margin-right: auto; }
 .parada--entorno .bloque-texto { margin-left: auto; max-width: 31rem; }
 .cifras { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 1.2rem 2.2rem; margin: 1.6rem 0 1.2rem; }
@@ -261,8 +281,8 @@ main { position: relative; z-index: 2; overflow-x: clip; }   /* clip, no hidden:
 .fachada-tanda.puesta { opacity: 1; transform: none; }
 
 /* 2 · la foto: el mundo se queda quieto en la cámara de la foto; abajo, el pie */
-.parada--foto { height: 170svh; }
-.foto-pie-caja { position: sticky; top: calc(100svh - 7.5rem); padding: 0 var(--margen); display: flex; justify-content: center; }
+.parada--foto { height: calc(170 * var(--h1)); }
+.foto-pie-caja { position: sticky; top: calc(100 * var(--h1) - 7.5rem); padding: 0 var(--margen); display: flex; justify-content: center; }
 .foto-pie {
   margin: 0; max-width: 40rem; padding: .8rem 1.3rem; text-align: center; font-size: 1rem; border-radius: var(--r-panel);
   background: rgb(14 22 21 / .74); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
@@ -292,7 +312,7 @@ main { position: relative; z-index: 2; overflow-x: clip; }   /* clip, no hidden:
 .hoja-dentro::before { bottom: calc(100% + 4px); background: var(--acento); -webkit-mask: var(--ria-trazo) 0 0 / 240px 26px repeat-x; mask: var(--ria-trazo) 0 0 / 240px 26px repeat-x; }
 /* la losa que sube en ola, a un corte de la pincelada */
 .hoja-dentro::after { background: var(--losa); -webkit-mask: var(--ria-ola) 0 0 / 240px 26px repeat-x; mask: var(--ria-ola) 0 0 / 240px 26px repeat-x; }
-.parada--apartamentos { margin-top: 26svh; }
+.parada--apartamentos { margin-top: calc(26 * var(--h1)); }
 .hoja-cabeza { max-width: 50rem; margin-bottom: 2.4rem; position: relative; }
 .hoja-entradilla { font-size: clamp(1.1rem, 1.6vw, 1.26rem); max-width: 42rem; }
 .por-confirmar { font-size: .94rem; color: var(--tinta-suave); }
@@ -375,7 +395,7 @@ html.con-movimiento .foto.puesta { clip-path: inset(0 0 0 0 round var(--r-foto))
 }
 
 /* 5 · servicios: hoja a un lado, la piscina al atardecer al otro */
-.parada--servicios { padding-top: 70svh; }
+.parada--servicios { padding-top: calc(70 * var(--h1)); }
 .hoja--lado .hoja-dentro { max-width: 52rem; margin-left: auto; }
 .servicios { list-style: none; margin: 0 0 2.6rem; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: 1.6rem; }
 .servicios li { display: flex; gap: .9rem; align-items: flex-start; padding: 1rem 0 1.1rem; border-top: 1px solid var(--linea); }
@@ -403,7 +423,7 @@ html.con-movimiento .foto.puesta { clip-path: inset(0 0 0 0 round var(--r-foto))
 }
 
 /* 5→6 · opiniones, al atardecer */
-.parada--opiniones { padding: 48svh var(--margen) 20svh; }
+.parada--opiniones { padding: calc(48 * var(--h1)) var(--margen) calc(20 * var(--h1)); }
 .opiniones-dentro { max-width: 46rem; }
 .cita { margin: 0 0 2rem; padding-left: 1.4rem; border-left: 3px solid var(--acento-claro); }
 .cita blockquote { margin: 0; }
@@ -412,7 +432,7 @@ html.con-movimiento .foto.puesta { clip-path: inset(0 0 0 0 round var(--r-foto))
 .cita figcaption span { font-weight: 400; color: var(--claro-suave); margin-left: .3em; }
 
 /* 6 · reservar, de noche */
-.parada--reservar { padding: 40svh var(--margen) 10svh; }
+.parada--reservar { padding: calc(40 * var(--h1)) var(--margen) calc(10 * var(--h1)); }
 .reservar-dentro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 33rem); gap: clamp(2rem, 5vw, 5rem); align-items: start; max-width: 78rem; margin: 0 auto; }
 .contacto { font-style: normal; display: grid; gap: .45rem; margin: 1.4rem 0; }
 .contacto a, .contacto-linea { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; }
@@ -469,7 +489,7 @@ html.con-movimiento .foto.puesta { clip-path: inset(0 0 0 0 round var(--r-foto))
 @media (max-width: 920px) { .reservar-dentro { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- pie: de noche, la casa encendida y el emblema entero ---------- */
-.pie { position: relative; z-index: 2; padding: 34svh var(--margen) 2.4rem; overflow-x: clip; }
+.pie { position: relative; z-index: 2; padding: calc(34 * var(--h1)) var(--margen) 2.4rem; overflow-x: clip; }
 .pie-dentro { max-width: 78rem; margin: 0 auto; }
 .pie-obra { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-bottom: 2.6rem; }
 .pie-frase { font-size: clamp(2.3rem, 5.6vw, 5rem); font-weight: 760; font-stretch: 80%; line-height: .95; letter-spacing: -.03em; max-width: 11em; margin: 0; text-shadow: 0 2px 30px rgb(10 17 16 / .6); }
@@ -548,11 +568,12 @@ html[data-zona="hoja"] .diario, html[data-zona="lado"] .diario, html.explorando 
   .parada--entorno .bloque-texto, .parada--casa .bloque-texto { margin: 0; max-width: none; }
   .cifras { grid-template-columns: repeat(2, auto); gap: .9rem 1.6rem; margin: 1.1rem 0 .8rem; }
   .cifra dd { font-size: 2.3rem; }
-  #como-llegar { margin-top: 70svh; padding: 28svh 0 22svh; }
-  .rotulo--camino { padding: 14svh 0 38svh; }
+  #como-llegar { margin-top: calc(70 * var(--h1)); padding: calc(28 * var(--h1)) 0 calc(22 * var(--h1)); }
+  .rotulo--camino { padding: calc(14 * var(--h1)) 0 calc(38 * var(--h1)); }
   .hora { left: var(--margen); right: auto; bottom: auto; top: calc(var(--cab) + .4rem); font-size: .74rem; }
+  .mundo-cargando { left: var(--margen); right: auto; bottom: auto; top: calc(var(--cab) + 2.7rem); font-size: .74rem; }
   .bloque-texto::before { inset: -14% -30%; }
-  .foto-pie-caja { top: calc(100svh - 9rem); }
+  .foto-pie-caja { top: calc(100 * var(--h1) - 9rem); }
   .hero-abajo { flex-direction: column; align-items: flex-start; }
 }
 
