@@ -13,7 +13,7 @@
    ------------------------------------------------------------------ */
 import * as THREE from './vendor/three.module.min.js';
 import { cargarTerreno } from './terreno.js';
-import { crearCielo } from './cielo.js';
+import { crearCielo } from './cielo.js?v=2';
 import { crearCasa } from './casa.js';
 import { crearEntorno } from './entorno.js';
 import { crearPueblo } from './pueblo.js';
@@ -129,24 +129,30 @@ export async function crearMundo({ contenedor, movil, ligera = false, version, b
   let explorando = false, controles = null, vuelta = 0;
   const poseVuelta = { p: new THREE.Vector3(), m: new THREE.Vector3() };
   const pos = new THREE.Vector3(), mira = new THREE.Vector3();
-  let ultimaLuz = '', ultimoMin = -1;
+  let ultimaLuz = '', ultimaDir = '';
   // la versión sobria (mando de maqueta de Web: html.sobria) enseña el conjunto terminado siempre
   let sobria = document.documentElement.classList.contains('sobria');
   addEventListener('mazuga:densidad', () => { sobria = document.documentElement.classList.contains('sobria'); pedir(); });
   const casaLuz = { noche: 0 };
-  let sombraPendiente = true, desdeSombra = 0;
+  let sombraPendiente = true, desdeSombra = 4;   // 4: el primer fotograma ya pone la luz y su sombra
 
-  function ponerHora(s) {
+  // los colores del cielo siguen a la cámara en cada fotograma; la dirección de la luz, solo cuando toca rehacer la
+  // sombra (conLuz), y en ese mismo fotograma: si la luz gira y la sombra se rehace 3 fotogramas después, parpadea
+  // (se veía al llegar a Reservar: de la puesta a la noche pasan dos horas en una parada y la cámara frena ~3 s)
+  function ponerHora(s, conLuz) {
     const m = minutoDe(s, dia);
     const clave = estacion + Math.round(m);
-    if (clave === ultimaLuz) return;
-    ultimaLuz = clave;
+    const colores = clave !== ultimaLuz, direccion = conLuz && clave !== ultimaDir;
+    if (!colores && !direccion) return;
     const f = instante(dia, m), so = sol(f), lu = luna(f);
-    const L = cielo.poner(so, lu);
-    mar.cielo(L.hor);
-    casaLuz.noche = L.noche;
-    if (Math.round(m) !== ultimoMin) { ultimoMin = Math.round(m); sombraPendiente = true; }
-    document.documentElement.style.setProperty('--cielo-hor', css(L.hor));
+    if (colores) {
+      ultimaLuz = clave;
+      const L = cielo.poner(so, lu);
+      mar.cielo(L.hor);
+      casaLuz.noche = L.noche;
+      document.documentElement.style.setProperty('--cielo-hor', css(L.hor));
+    }
+    if (direccion) { ultimaDir = clave; cielo.moverLuz(so, lu); sombraPendiente = true; }
   }
 
   // ---------- la foto de la parada 2: la pone Web en #foto-casa .foto-hueco (con el aspecto de la foto; la imagen
@@ -256,15 +262,16 @@ export async function crearMundo({ contenedor, movil, ligera = false, version, b
     else if (!est.equals(estObj)) { est.copy(estObj); T.comun.uEst.value.copy(est); }
 
     const s = explorando ? sObj : sCam;
-    ponerHora(s);
+    desdeSombra++;
+    const tocaSombra = !moviendo || desdeSombra >= 4;
+    ponerHora(s, tocaSombra);
     if (cinta) { const o = Math.round(pesoCinta(s, R.sPorton) * .9 * 1000) / 1000; cinta.mat.opacity = o; cinta.malla.visible = o > 0; }
     // el conjunto: entero en la portada, solar desde la toma alta, se levanta al entrar por el portón (rail.js)
     const obra = sobria ? 1 : obraEn(s, R.sPorton), dibujo = sobria ? 0 : dibujoEn(s, R.sPorton);
     casa.poner({ obra, dibujo, noche: casaLuz.noche });
     if (obra > 0 && obra < 1) sombraPendiente = true;
     if (moviendo) mar.tick(dt);
-    desdeSombra++;
-    if (sombraPendiente && (desdeSombra >= 4 || !moviendo)) { renderer.shadowMap.needsUpdate = true; sombraPendiente = false; desdeSombra = 0; }
+    if (sombraPendiente && tocaSombra) { renderer.shadowMap.needsUpdate = true; sombraPendiente = false; desdeSombra = 0; }
 
     // lo que sabe la cámara, para la página: la foto (opacidad propuesta)
     const foObj = fundidoFoto(s) * (1 - suave(.12, 1, dFoto));
@@ -297,7 +304,7 @@ export async function crearMundo({ contenedor, movil, ligera = false, version, b
   addEventListener('mazuga:estacion', e => {
     estacion = e.detail.estacion; dia = diaDe(estacion); estObj.set(...W[estacion]);
     entorno.estacion(estacion); pueblo.estacion(estacion);
-    ultimaLuz = ''; sombraPendiente = true; pedir();
+    ultimaLuz = ''; ultimaDir = ''; sombraPendiente = true; pedir();
   });
   addEventListener('mazuga:casa-textura', () => pedir());
   document.addEventListener('visibilitychange', () => { if (!document.hidden) pedir(); });

@@ -105,14 +105,11 @@ export function crearCielo(THREE, { escena, renderer, movil, conv = 0, centro = 
     escena.fog.density = (1.15e-4) * (1 + .5 * L.noche);
     renderer.toneMappingExposure = L.exp;
 
-    // la luz directa: el sol si está arriba; si no, la luna (si ha salido)
+    // la luz directa: el sol si está arriba; si no, la luna (si ha salido). Aquí solo color e intensidad:
+    // la dirección y si da sombra van en moverLuz, que escena.js llama en el mismo fotograma en que rehace la sombra
     const deLuna = so.alt < -4 && lu.alt > 2;
-    const dLuz = deLuna ? dLuna : (so.alt > -2 ? dSol : dLuna);
     srgb(sol.color, deLuna ? [.66, .74, .92] : L.sol);
     sol.intensity = deLuna ? .12 + .38 * lu.fraccion : L.i;
-    sol.target.position.set(...centro);
-    sol.position.copy(dLuz).multiplyScalar(400).add(sol.target.position);
-    sol.castShadow = sol.intensity > .08 && dLuz.y > .03;
     srgb(cielo.color, L.hc); srgb(cielo.groundColor, L.hs);
     // r155+ (luces físicas): la luz de cielo necesita más que en la tabla, y más de noche (la luna sola no basta)
     cielo.intensity = L.hi * (1.8 + .8 * L.noche);
@@ -124,5 +121,16 @@ export function crearCielo(THREE, { escena, renderer, movil, conv = 0, centro = 
     if (f !== faseHecha) { lunaMat.map?.dispose(); lunaMat.map = texturaLuna(THREE, f); lunaMat.needsUpdate = true; faseHecha = f; }
     return L;
   }
-  return { poner, cupula, sol, cielo, uniforms: u };
+
+  /** Dirección de la luz directa y si da sombra. Si cambia sin rehacer el mapa de sombras, la sombra parpadea. */
+  function moverLuz(so, lu) {
+    const deLuna = so.alt < -4 && lu.alt > 2;
+    const dLuz = deLuna ? dir(lu.az, lu.alt) : (so.alt > -2 ? dir(so.az, so.alt) : dir(lu.az, lu.alt));
+    const i = deLuna ? .12 + .38 * lu.fraccion : luz(so.alt).i;
+    sol.target.position.set(...centro);
+    sol.position.copy(dLuz).multiplyScalar(400).add(sol.target.position);
+    // a ras de horizonte (< ~4°) la sombra se estira cientos de metros y barre el valle con cada minuto: sin sombra
+    sol.castShadow = i > .08 && dLuz.y > .07;
+  }
+  return { poner, moverLuz, cupula, sol, cielo, uniforms: u };
 }
