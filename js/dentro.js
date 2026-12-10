@@ -315,6 +315,11 @@ async function montar(reducido) {
     if (n != null && typeof A.verApartamento === 'function' && desdeRotulo) A.verApartamento(n);
     pedir();
   }
+  // al revés: la pestaña de la galería elegida a mano resalta su apartamento («Fuera», el 0, ninguno)
+  addEventListener('mazuga:piso', e => {
+    const n = e.detail && e.detail.n;
+    elegir(aptos.some(p => p.a.n === n) ? n : null);
+  });
   function abrirFotos(s, desde) {
     if (!s.e.foto || typeof A.abrirFoto !== 'function') return false;
     return A.abrirFoto(s.e.foto, desde || s.boton);

@@ -136,13 +136,16 @@
   A.verApartamento = n => verPiso(n, false);
   if (pestanas.length) {
     verPiso(1, false);
+    // la pestaña elegida a mano se avisa a «La casa por dentro» (js/dentro.js), que resalta ese apartamento
+    const avisarPiso = n => dispatchEvent(new CustomEvent('mazuga:piso', { detail: { n: Number(n) } }));
     pestanas.forEach((p, i) => {
-      p.addEventListener('click', () => verPiso(p.dataset.piso, false));
+      p.addEventListener('click', () => { if (verPiso(p.dataset.piso, false)) avisarPiso(p.dataset.piso); });
       p.addEventListener('keydown', e => {
         const k = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: pestanas.length - 1 }[e.key];
         if (k == null) return;
         e.preventDefault();
-        verPiso(pestanas[(k + pestanas.length) % pestanas.length].dataset.piso, true);
+        const n = pestanas[(k + pestanas.length) % pestanas.length].dataset.piso;
+        if (verPiso(n, true)) avisarPiso(n);
       });
     });
   }
