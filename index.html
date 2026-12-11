@@ -10,6 +10,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
+<!-- estados que comprobar-pintado.mjs recorre además de la página normal (plantillas-negocios-web/scripts) -->
+<meta name="comprobar-pintado" content="?cargando">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Apartamentos La Mazuga · Poo de Llanes, Asturias</title>
 <meta name="description" content="Seis apartamentos de uno, dos y tres dormitorios en Poo de Llanes (Asturias), con jardín y piscina, a cinco minutos a pie de la playa de Poo.">
@@ -39,7 +41,10 @@
     if (!location.hash) window.scrollTo(0, 0);
     // el póster del 3D (la fachada) mientras la costa se monta; sin él cuando no habrá 3D
     var red = navigator.connection && navigator.connection.saveData;
-    if (!q.has('sin-3d') && !red && !matchMedia('(prefers-reduced-motion: reduce)').matches) h.classList.add('con-poster');
+    // (?cargando: el aviso de carga quieto para las pruebas sin WebGL, también con movimiento reducido; solo en local o con
+    // ?revision, como en arranque.js)
+    var congelado = q.has('cargando') && (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) || q.has('revision'));
+    if (!q.has('sin-3d') && (congelado || (!red && !matchMedia('(prefers-reduced-motion: reduce)').matches))) h.classList.add('con-poster');
     // MANDO DE MAQUETA (no viaja al cliente): versión y color, solo con ?revision
     if (q.has('revision')) {
       h.classList.add('revision');
@@ -60,6 +65,9 @@
   <a class="marca" href="#llegada" aria-label="Apartamentos La Mazuga, al principio">
     <img src="img/logo.svg" width="160" height="80" alt="Cueto Mazuga, apartamentos">
   </a>
+  <!-- el aviso de carga del 3D cuando ya no se ve el de la portada: dentro de la barra, entre el logo y el menú (no tapa
+       nada que no tape ya la cabecera); lo rellena js/mundo/arranque.js -->
+  <p class="carga-mini" aria-hidden="true"><span data-carga-corto>Cargando 3D…</span><span class="carga-barra"><i></i></span></p>
   <button class="menu-boton" id="menu-boton" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-raya"></span><span class="visual-oculto">Menú</span></button>
   <nav class="menu" id="menu" aria-label="El recorrido">
     <ol>
@@ -78,7 +86,6 @@
   <!-- póster mientras carga el 3D: la fachada de los miradores (la misma cara que la portada 3D), a 640 px y
        suavizada; se funde con el 3D cuando está listo. Sin 3D (plan B) no sale. -->
   <div class="mundo-poster" aria-hidden="true"><picture><source type="image/webp" srcset="img/fotos/portada-640.webp"><img src="img/fotos/portada-640.jpg" width="640" height="480" alt="" fetchpriority="high" decoding="async" id="poster-img"></picture></div>
-  <p class="mundo-cargando" aria-hidden="true"><span class="mundo-cargando-punto"></span>Montando la costa en 3D…</p>
   <!-- la foto de la parada 2: el 3D pone su cámara en este mismo hueco y se funde en ella (data/casa-foto.json) -->
   <div class="foto-casa" id="foto-casa" aria-hidden="true">
     <div class="foto-hueco">
@@ -114,6 +121,8 @@
       <div class="hero-arriba">
         <p class="hero-lugar">Poo de Llanes · Asturias</p>
         <h1 class="hero-nombre" id="llegada-tit"><span class="hero-pre">Apartamentos</span> <span class="hero-c">La Mazuga</span></h1>
+        <!-- el aviso de carga del 3D, donde se mira: con el porcentaje real (js/mundo/arranque.js); sin 3D no sale -->
+        <p class="hero-carga" aria-hidden="true"><span data-carga-texto>Cargando la costa en 3D…</span><span class="carga-barra"><i></i></span></p>
       </div>
       <div class="hero-abajo">
         <p class="entradilla">Seis apartamentos de uno, dos y tres dormitorios, con jardín y piscina, a cinco minutos a pie de la playa de Poo.</p>

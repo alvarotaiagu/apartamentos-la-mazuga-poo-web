@@ -24,7 +24,7 @@ import { css } from './luz.js';
 
 const json = url => fetch(url).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); });
 
-export async function crearMundo({ contenedor, movil, ligera = false, version, base = 'img/terreno/', inicial = {} }) {
+export async function crearMundo({ contenedor, movil, ligera = false, version, base = 'img/terreno/', inicial = {}, alProgreso }) {
   const v = version ? '?v=' + version : '';
   const q = new URLSearchParams(location.search);
   const lienzo = document.createElement('canvas');
@@ -46,7 +46,7 @@ export async function crearMundo({ contenedor, movil, ligera = false, version, b
 
   // ---------- el mundo ----------
   const [T, foto, conjunto] = await Promise.all([
-    cargarTerreno(THREE, { base, movil, ligera, version, renderer }),
+    cargarTerreno(THREE, { base, movil, ligera, version, renderer, alProgreso }),
     json('data/casa-foto.json' + v).catch(() => json('data/casa-foto-provisional.json' + v)).catch(() => null),
     json('data/conjunto.json' + v).catch(() => ({})),
   ]);
