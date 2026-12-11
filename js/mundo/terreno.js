@@ -115,25 +115,38 @@ export function ficherosTerreno(meta, chico) {
   };
 }
 
+// Lo que pesa cada fichero al bajar (kB; [móvil o ligera, ordenador]; img/terreno a 2026-12-10, terreno.json comprimido
+// como lo sirve GitHub Pages). Solo marca el ritmo de la barra «Cargando la costa en 3D · N %»: si se regeneran los datos
+// y cambian los tamaños, la barra corre algo distinto y nada más. Las claves son las de ficherosTerreno.
+const PESO_KB = {
+  meta: [314, 314], altG: [252, 494], altP: [69, 276], altD: [246, 246], altT: [52, 52], arboles: [51, 51],
+  orto: [654, 1349], orP0: [104, 389], orP1: [171, 523], ortoD: [183, 675], ortoT: [36, 88], agua: [47, 47],
+};
+
 /**
+ * alProgreso(f): f de 0 a 1, la parte de los ficheros del terreno ya bajada (por peso); 1 cuando están todos.
  * @returns {Promise<{meta, grupo, alturaEn:(x,z)=>number, comun, EX, materiales, mallas, arboles: Int16Array}>}
  */
-export async function cargarTerreno(THREE, { base, movil, ligera, version, renderer }) {
+export async function cargarTerreno(THREE, { base, movil, ligera, version, renderer, alProgreso }) {
   const v = version ? '?v=' + version : '';
-  const meta = await pedir(base + 'terreno.json' + v, 'json');
-  const EX = meta.exageracion;
   const chico = movil || ligera;
+  const k = chico ? 0 : 1;
+  const total = Object.values(PESO_KB).reduce((s, p) => s + p[k], 0);
+  let bajado = 0;
+  const cuenta = clave => x => { bajado += PESO_KB[clave][k]; if (alProgreso) alProgreso(Math.min(1, bajado / total)); return x; };
+  const meta = await pedir(base + 'terreno.json' + v, 'json').then(cuenta('meta'));
+  const EX = meta.exageracion;
   const F = ficherosTerreno(meta, chico);
   const [nx, nz] = chico ? meta.mallas[0] : meta.mallas[1];
   const P = meta.pasillo, [pnx, pnz] = chico ? P.mallas[0] : P.mallas[1];
   const D = meta.detalle, T = meta.patio;
 
   const cargador = new THREE.TextureLoader();
-  const tex = url => new Promise((ok, mal) => cargador.load(url, ok, undefined, mal));
+  const bin = clave => pedir(base + F[clave] + v).then(cuenta(clave));
+  const tex = clave => new Promise((ok, mal) => cargador.load(base + F[clave] + v, ok, undefined, mal)).then(cuenta(clave));
   const [bufG, bufP, bufD, bufT, bufA, orto, orP0, orP1, ortoD, ortoT, agua] = await Promise.all([
-    pedir(base + F.altG + v), pedir(base + F.altP + v), pedir(base + F.altD + v), pedir(base + F.altT + v), pedir(base + F.arboles + v),
-    tex(base + F.orto + v), tex(base + F.orP0 + v), tex(base + F.orP1 + v), tex(base + F.ortoD + v), tex(base + F.ortoT + v),
-    tex(base + F.agua + v),
+    bin('altG'), bin('altP'), bin('altD'), bin('altT'), bin('arboles'),
+    tex('orto'), tex('orP0'), tex('orP1'), tex('ortoD'), tex('ortoT'), tex('agua'),
   ]);
   agua.colorSpace = THREE.NoColorSpace;
   const altG = new Uint16Array(bufG), altP = new Uint16Array(bufP), altD = new Uint16Array(bufD), altT = new Uint16Array(bufT);

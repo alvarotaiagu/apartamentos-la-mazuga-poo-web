@@ -22,6 +22,7 @@ http://localhost:9011/
 | `?revision` | saca el **mando de maqueta**: versión (Paseo / Sobria) y color (Ría / Revoco / Prado) |
 | `?sin-3d` | fuerza el plan B 2D (también con «reducir movimiento», ahorro de datos o sin WebGL2) |
 | `?ligera` | versión ligera del 3D, para comparar |
+| `?cargando` | (en local o con `?revision`) deja la página quieta en «Cargando la costa en 3D · 64 %» sin pedir el 3D: para ver el aviso de carga (y para `comprobar-pintado.mjs`, que lo recorre solo por el `<meta name="comprobar-pintado">`) |
 | `?fecha=AAAA-MM-DD`, `?hora=HH:MM` | el «hoy» y la hora del sol y la luna (y del calendario) |
 | `?fps` | contador de fotogramas del 3D |
 

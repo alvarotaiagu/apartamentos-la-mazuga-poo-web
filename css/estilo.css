@@ -166,21 +166,41 @@ p { margin: 0 0 1em; }
    Encima del plan B y del lienzo, debajo del velo; se va con el mismo fundido que el plan B. Sin 3D, no sale. */
 .mundo-poster { display: none; position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 html.con-poster .mundo-poster { display: block; }
-html.sin-3d .mundo-poster, html.sin-3d .mundo-cargando { display: none; }
+html.sin-3d .mundo-poster { display: none; }
 .mundo-poster picture, .mundo-poster img { display: block; width: 100%; height: 100%; }
 .mundo-poster img { object-fit: cover; object-position: 50% 45%; filter: blur(3px) saturate(.92) brightness(.8); transform: scale(1.06); }
 .mundo.con-3d .mundo-poster { opacity: 0; transition: opacity 1.1s ease 1s; }
-.mundo-cargando {
-  display: none; position: fixed; z-index: 20; right: var(--margen); bottom: 3.9rem; margin: 0;
-  align-items: center; gap: .55rem; padding: .4rem .75rem; border-radius: 999px;
-  font-size: .78rem; font-weight: 500; color: var(--claro);
-  background: rgb(14 22 21 / .58); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+/* el aviso de carga del 3D: js/mundo/arranque.js pone --carga (de 0 a 1) y el texto con el porcentaje real. Solo con
+   póster y mientras el 3D no ha llegado; sin 3D (plan B) no sale. Grande bajo el nombre (.hero-carga, donde se mira:
+   en una esquina no lo veía nadie); si ya no se ve (se ha bajado antes de tiempo), corto y dentro de la barra de la
+   cabecera, entre el logo y el menú (.carga-mini: colgado debajo pisaba los títulos al bajar), y al llegar el 3D dice
+   «Ya está» un momento (carga-lista). */
+.hero-carga, .carga-mini { display: none; }
+.carga-barra { display: block; height: 4px; border-radius: 999px; background: rgb(241 244 243 / .26); overflow: hidden; }
+.carga-barra i {
+  display: block; height: 100%; border-radius: inherit; background: var(--acento-claro);
+  transform-origin: 0 50%; transform: scaleX(var(--carga, .02)); transition: transform .5s cubic-bezier(.2, .7, .2, 1);
 }
-html.con-poster:not(.con-3d):not(.sin-3d) .mundo-cargando { display: flex; }
-html[data-zona="hoja"] .mundo-cargando, html[data-zona="lado"] .mundo-cargando { opacity: 0; }
-.mundo-cargando-punto { width: .5rem; height: .5rem; border-radius: 50%; background: var(--acento-claro); animation: cargando 1.4s ease-in-out infinite; }
-@keyframes cargando { 50% { opacity: .25; } }
-@media (prefers-reduced-motion: reduce) { .mundo-cargando-punto { animation: none; } }
+html.con-poster:not(.sin-3d) .hero-carga { display: grid; }
+.hero-carga {
+  gap: .65rem; width: min(100%, 26rem); margin: clamp(1rem, calc(3 * var(--h1)), 1.8rem) 0 0;
+  font-size: clamp(1rem, 1.5vw, 1.3rem); font-weight: 620; font-variant-numeric: tabular-nums; color: var(--claro);
+  text-shadow: 0 1px 12px rgb(10 17 16 / .65);
+  transition: opacity .6s ease, visibility 0s linear .6s;
+}
+html.con-3d .hero-carga { opacity: 0; visibility: hidden; }
+html.con-poster:not(.sin-3d) .carga-mini { display: flex; }
+.carga-mini {
+  flex-direction: column; gap: .3rem; margin: 0; padding: .4rem .85rem .5rem; border-radius: 12px; white-space: nowrap;
+  font-size: .9rem; font-weight: 620; line-height: 1.2; font-variant-numeric: tabular-nums; color: var(--claro);
+  background: rgb(14 22 21 / .82); box-shadow: inset 0 0 0 1px rgb(241 244 243 / .16);
+  opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility 0s linear .35s;
+}
+.carga-mini .carga-barra { height: 3px; }
+.hero-carga .carga-barra { height: 5px; }
+html.carga-fuera.con-poster:not(.con-3d):not(.sin-3d) .carga-mini, html.carga-fuera.carga-lista .carga-mini {
+  opacity: 1; visibility: visible; transition: opacity .35s ease, visibility 0s;
+}
 /* la foto de la parada 2. La opacidad la lleva el 3D (--foto-3d: solo con la cámara ya en el punto de la foto);
    sin 3D (plan B), la del scroll (--foto). En horizontal llena la pantalla (cover); en vertical va a lo ancho y sus
    bordes de arriba y abajo se funden con el cielo y el jardín. */
@@ -571,7 +591,7 @@ html[data-zona="hoja"] .diario, html[data-zona="lado"] .diario, html.explorando 
   #como-llegar { margin-top: calc(70 * var(--h1)); padding: calc(28 * var(--h1)) 0 calc(22 * var(--h1)); }
   .rotulo--camino { padding: calc(14 * var(--h1)) 0 calc(38 * var(--h1)); }
   .hora { left: var(--margen); right: auto; bottom: auto; top: calc(var(--cab) + .4rem); font-size: .74rem; }
-  .mundo-cargando { left: var(--margen); right: auto; bottom: auto; top: calc(var(--cab) + 2.7rem); font-size: .74rem; }
+  .carga-mini { font-size: .74rem; padding: .35rem .65rem .45rem; }
   .bloque-texto::before { inset: -14% -30%; }
   .foto-pie-caja { top: calc(100 * var(--h1) - 9rem); }
   .hero-abajo { flex-direction: column; align-items: flex-start; }
